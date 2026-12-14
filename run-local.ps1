@@ -24,6 +24,9 @@ try {
   if (-not (Test-Path $keyFile)) { throw "Key file missing: $keyFile" }
   $env:DATA_GOV_IN_API_KEY = (Get-Content -Raw $keyFile).Trim()
 
+  # data/ is rebuilt on every run, so drop any leftovers before pulling.
+  git checkout --quiet -- data 2>&1 | Out-Null
+  git clean --quiet -fd data 2>&1 | Out-Null
   git pull --quiet --rebase 2>&1 | Out-Null
   if ($LASTEXITCODE -ne 0) { throw "git pull failed" }
 
