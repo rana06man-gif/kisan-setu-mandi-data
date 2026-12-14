@@ -158,7 +158,8 @@ async function fetchAll(key) {
         body = await res.json();
         break;
       } catch (e) {
-        const msg = String(e?.message ?? e).replaceAll(key, '***');
+        const cause = e?.cause ? ` (${e.cause.code ?? ''} ${e.cause.message ?? ''})` : '';
+        const msg = (String(e?.message ?? e) + cause).replaceAll(key, '***');
         if (attempt >= 4) throw new Error(`offset ${offset}: ${msg}`);
         console.warn(`offset ${offset} attempt ${attempt} failed: ${msg}; retrying`);
         await new Promise((r) => setTimeout(r, 5000 * attempt));
