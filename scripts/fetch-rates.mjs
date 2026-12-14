@@ -11,7 +11,8 @@ import { pathToFileURL } from 'node:url';
 
 const RESOURCE = '9ef84268-d588-465a-a308-a864a43d0070';
 const API = `https://api.data.gov.in/resource/${RESOURCE}`;
-const PAGE = 1000;
+// One big page: offset paging on this API returns overlapping pages.
+const PAGE = 50000;
 const OUT = new URL('../data/', import.meta.url);
 
 // Kisan Setu crop id -> test on the Agmarknet commodity name.
@@ -153,7 +154,7 @@ async function fetchAll(key) {
     let body;
     for (let attempt = 1; ; attempt++) {
       try {
-        const res = await fetch(url, { signal: AbortSignal.timeout(60_000), headers: { 'User-Agent': 'kisan-setu-mandi-data' } });
+        const res = await fetch(url, { signal: AbortSignal.timeout(240_000), headers: { 'User-Agent': 'kisan-setu-mandi-data' } });
         if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
         body = await res.json();
         break;
@@ -171,7 +172,16 @@ async function fetchAll(key) {
     console.log(`fetched ${all.length}/${total}`);
     if (recs.length === 0) break;
   }
-  return all;
+  // Offset paging is not stable on this API: pages can overlap. Drop exact duplicates.
+  const seen = new Set();
+  const unique = all.filter((r) => {
+    const k = JSON.stringify(Object.entries(r).sort());
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+  console.log(`unique records: ${unique.length} of ${all.length}`);
+  return unique;
 }
 
 async function readJson(u) {
