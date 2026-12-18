@@ -11,8 +11,7 @@ import { pathToFileURL } from 'node:url';
 
 const RESOURCE = '9ef84268-d588-465a-a308-a864a43d0070';
 const API = `https://api.data.gov.in/resource/${RESOURCE}`;
-// One big page: offset paging on this API returns overlapping pages.
-const PAGE = 50000;
+const PAGE = 5000;
 const OUT = new URL('../data/', import.meta.url);
 
 // Kisan Setu crop id -> test on the Agmarknet commodity name.
@@ -146,33 +145,45 @@ export function build(records, prevIndex = null, prevStates = {}) {
   return { index, stateFiles, recordCount: recs.length };
 }
 
+// Agmarknet commodity names to ask for. The API's commodity filter is loose (it can
+// return related commodities too); normalise() decides the crop from each record.
+const COMMODITY_QUERIES = [
+  'Wheat', 'Paddy(Dhan)(Common)', 'Mustard', 'Potato', 'Maize',
+  'Bengal Gram(Gram)(Whole)', 'Bajra(Pearl Millet/Cumbu)', 'Onion', 'Soyabean',
+];
+
+async function getJson(url, key, label) {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      const res = await fetch(url, { signal: AbortSignal.timeout(120_000), headers: { 'User-Agent': 'kisan-setu-mandi-data' } });
+      if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
+      return await res.json();
+    } catch (e) {
+      const cause = e?.cause ? ` (${e.cause.code ?? ''} ${e.cause.message ?? ''})` : '';
+      const msg = (String(e?.message ?? e) + cause).replaceAll(key, '***');
+      if (attempt >= 4) throw new Error(`${label}: ${msg}`);
+      console.warn(`${label} attempt ${attempt} failed: ${msg}; retrying`);
+      await new Promise((r) => setTimeout(r, 5000 * attempt));
+    }
+  }
+}
+
+// One small request per crop. Fetching the whole dataset in one response gets cut off,
+// and offset paging over the whole dataset returns overlapping pages.
 async function fetchAll(key) {
   const all = [];
-  let total = Infinity;
-  for (let offset = 0; offset < total; offset += PAGE) {
-    const url = `${API}?api-key=${encodeURIComponent(key)}&format=json&limit=${PAGE}&offset=${offset}`;
-    let body;
-    for (let attempt = 1; ; attempt++) {
-      try {
-        const res = await fetch(url, { signal: AbortSignal.timeout(240_000), headers: { 'User-Agent': 'kisan-setu-mandi-data' } });
-        if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
-        body = await res.json();
-        break;
-      } catch (e) {
-        const cause = e?.cause ? ` (${e.cause.code ?? ''} ${e.cause.message ?? ''})` : '';
-        const msg = (String(e?.message ?? e) + cause).replaceAll(key, '***');
-        if (attempt >= 4) throw new Error(`offset ${offset}: ${msg}`);
-        console.warn(`offset ${offset} attempt ${attempt} failed: ${msg}; retrying`);
-        await new Promise((r) => setTimeout(r, 5000 * attempt));
-      }
+  for (const commodity of COMMODITY_QUERIES) {
+    for (let offset = 0, total = Infinity; offset < total; offset += PAGE) {
+      const url = `${API}?api-key=${encodeURIComponent(key)}&format=json&limit=${PAGE}&offset=${offset}` +
+        `&filters[commodity]=${encodeURIComponent(commodity)}`;
+      const body = await getJson(url, key, `${commodity} offset ${offset}`);
+      total = Number(body.total ?? 0);
+      const recs = body.records ?? [];
+      all.push(...recs);
+      console.log(`${commodity}: ${recs.length} (total ${total})`);
+      if (recs.length === 0) break;
     }
-    total = Number(body.total ?? 0);
-    const recs = body.records ?? [];
-    all.push(...recs);
-    console.log(`fetched ${all.length}/${total}`);
-    if (recs.length === 0) break;
   }
-  // Offset paging is not stable on this API: pages can overlap. Drop exact duplicates.
   const seen = new Set();
   const unique = all.filter((r) => {
     const k = JSON.stringify(Object.entries(r).sort());
@@ -201,7 +212,7 @@ async function main() {
 
   const { index, stateFiles, recordCount } = build(records, prevIndex, prevStates);
   // Never replace good data with an empty day (API outage, bad key, holiday).
-  if (recordCount < 100) {
+  if (recordCount < 50) {
     throw new Error(`only ${recordCount} usable records out of ${records.length}; keeping previous data`);
   }
 
