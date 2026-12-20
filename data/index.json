@@ -1,829 +1,267 @@
 {
  "source": "Agmarknet via data.gov.in (Current Daily Price of Various Commodities from Various Markets)",
  "unit": "INR per quintal; pricePerQuintal is the median modal price across markets on asOf",
- "generatedAt": "2026-12-19T13:49:08.808Z",
+ "generatedAt": "2026-12-20T05:00:45.006Z",
  "india": {
   "wheat": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 2751,
-   "minPrice": 1290,
-   "maxPrice": 5760,
-   "marketCount": 291,
-   "change": 1
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 2600,
+   "minPrice": 2450,
+   "maxPrice": 3100,
+   "marketCount": 16,
+   "change": -151
   },
   "paddy": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 2475,
-   "minPrice": 95,
-   "maxPrice": 5935,
-   "marketCount": 281,
-   "change": -25
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 2445,
+   "minPrice": 1800,
+   "maxPrice": 4510,
+   "marketCount": 64,
+   "change": -30
   },
   "mustard": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 7600,
-   "minPrice": 2500,
-   "maxPrice": 115000,
-   "marketCount": 87,
-   "change": -243
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 7000,
+   "minPrice": 7000,
+   "maxPrice": 7000,
+   "marketCount": 1,
+   "change": -600
   },
   "potato": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 1800,
-   "minPrice": 0.01,
-   "maxPrice": 10500,
-   "marketCount": 390,
-   "change": 500
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 3250,
+   "minPrice": 4,
+   "maxPrice": 7000,
+   "marketCount": 147,
+   "change": 1450
   },
   "maize": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 2620,
-   "minPrice": 1908,
-   "maxPrice": 9250,
-   "marketCount": 243,
-   "change": -7
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 2601,
+   "minPrice": 2395,
+   "maxPrice": 2875,
+   "marketCount": 10,
+   "change": -19
   },
   "chana": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 6913,
-   "minPrice": 2000,
-   "maxPrice": 11000,
-   "marketCount": 167,
-   "change": 25
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 6500,
+   "minPrice": 5950,
+   "maxPrice": 7200,
+   "marketCount": 3,
+   "change": -413
   },
   "bajra": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 2678,
-   "minPrice": 1500,
-   "maxPrice": 4800,
-   "marketCount": 78,
-   "change": 25
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 2600,
+   "minPrice": 2350,
+   "maxPrice": 2920,
+   "marketCount": 4,
+   "change": -78
   },
   "onion": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 3700,
-   "minPrice": 0.01,
-   "maxPrice": 17500,
-   "marketCount": 419,
-   "change": 200
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 4750,
+   "minPrice": 1200,
+   "maxPrice": 6500,
+   "marketCount": 142,
+   "change": 1050
   },
   "soybean": {
-   "asOf": "2026-12-19",
-   "pricePerQuintal": 7145,
-   "minPrice": 1000,
+   "asOf": "2026-12-20",
+   "pricePerQuintal": 9500,
+   "minPrice": 6500,
    "maxPrice": 11000,
-   "marketCount": 225,
-   "change": -5
+   "marketCount": 7,
+   "change": 2355
   }
  },
  "states": {
   "Andhra Pradesh": {
    "file": "states/andhra-pradesh.json",
    "districts": [
-    "Anakapally",
-    "Ananthapuramu",
-    "Bapatla",
-    "Chittor",
     "Dr.B.R.A.Konaseema",
     "East Godavari",
     "Eluru",
     "Kakinada",
     "Krishna",
-    "Kurnool",
-    "Markapuram",
-    "NTR",
-    "Nandyal",
     "Palnadu",
-    "Parvathipuram Manyam",
-    "Polavaram",
     "Prakasam",
-    "SPSR Nellore",
-    "Sri Sathya Sai",
     "Srikakulam",
-    "Tirupathi",
-    "Vijayanagaram",
-    "West Godavari",
-    "YSR Kadapa"
+    "Tirupathi"
    ],
    "rates": {
     "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2450,
-     "minPrice": 1900,
-     "maxPrice": 4200,
-     "marketCount": 96,
-     "change": 0
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2451,
+     "minPrice": 2339,
+     "maxPrice": 3466.6658,
+     "marketCount": 21,
+     "change": 1
     },
     "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2450,
-     "minPrice": 2000,
-     "maxPrice": 3039,
-     "marketCount": 37,
-     "change": 0
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2530,
+     "minPrice": 2400,
+     "maxPrice": 2800,
+     "marketCount": 3,
+     "change": 80
     },
     "chana": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 6650,
-     "minPrice": 5500,
-     "maxPrice": 7700,
-     "marketCount": 14,
-     "change": 400
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 6500,
+     "minPrice": 5950,
+     "maxPrice": 7200,
+     "marketCount": 3,
+     "change": -150
     },
     "bajra": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3080,
-     "minPrice": 2900,
-     "maxPrice": 3259,
-     "marketCount": 2,
-     "change": 160
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2030,
-     "minPrice": 609,
-     "maxPrice": 2400,
-     "marketCount": 2,
-     "change": 2
-    },
-    "soybean": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 5600,
-     "minPrice": 5600,
-     "maxPrice": 5600,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2920,
+     "minPrice": 2920,
+     "maxPrice": 2920,
      "marketCount": 1,
-     "change": 0
-    }
-   }
-  },
-  "Assam": {
-   "file": "states/assam.json",
-   "districts": [
-    "Hailakandi",
-    "Tinsukia"
-   ],
-   "rates": {
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1000,
-     "minPrice": 850,
-     "maxPrice": 1800,
-     "marketCount": 2,
-     "change": -250
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3500,
-     "minPrice": 3200,
-     "maxPrice": 4000,
-     "marketCount": 2,
-     "change": -50
+     "change": -160
     }
    }
   },
   "Bihar": {
    "file": "states/bihar.json",
    "districts": [
-    "Banka",
-    "Bhojpur",
-    "Buxar",
-    "Chhapra",
-    "East Champaran/ Motihari",
-    "Muzaffarpur",
-    "Rohtas",
-    "Samastipur",
-    "Supaul",
-    "West Chambaran"
-   ],
-   "rates": {
-    "wheat": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2600,
-     "minPrice": 2500,
-     "maxPrice": 2650,
-     "marketCount": 1,
-     "change": 0
-    },
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2030,
-     "minPrice": 1950,
-     "maxPrice": 2100,
-     "marketCount": 2,
-     "change": 0
-    },
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1285,
-     "minPrice": 800,
-     "maxPrice": 1800,
-     "marketCount": 10,
-     "change": 185
-    },
-    "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2400,
-     "minPrice": 2350,
-     "maxPrice": 2450,
-     "marketCount": 1,
-     "change": 0
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 4200,
-     "minPrice": 2000,
-     "maxPrice": 6000,
-     "marketCount": 11,
-     "change": 700
-    }
-   }
-  },
-  "Chandigarh": {
-   "file": "states/chandigarh.json",
-   "districts": [
-    "Chandigarh"
+    "Rohtas"
    ],
    "rates": {
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 800,
-     "minPrice": 400,
-     "maxPrice": 1000,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 1100,
+     "minPrice": 1000,
+     "maxPrice": 1200,
      "marketCount": 1,
-     "change": -200
+     "change": -185
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2500,
-     "minPrice": 800,
-     "maxPrice": 2800,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 4687,
+     "minPrice": 4687,
+     "maxPrice": 4687,
      "marketCount": 1,
-     "change": -300
+     "change": 487
     }
    }
   },
   "Chattisgarh": {
    "file": "states/chattisgarh.json",
    "districts": [
-    "Balod",
-    "Balodabazar",
-    "Dhamtari",
-    "Durg",
-    "Kabirdham",
-    "Khairagarh Chhuikhadan Gandai",
-    "Mahasamund",
-    "Manendragarh Chirmiri Bhartpur",
-    "Mohla Manpur Ambagarh Chouki",
-    "Mungeli",
-    "Narayanpur",
-    "Raipur",
-    "Sarangarh Bilaigarh",
     "Surajpur"
    ],
    "rates": {
     "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2437,
-     "minPrice": 2000,
-     "maxPrice": 3350,
-     "marketCount": 21,
-     "change": 287
-    },
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1400,
-     "minPrice": 800,
-     "maxPrice": 1800,
-     "marketCount": 2,
-     "change": 0
-    },
-    "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2400,
-     "minPrice": 2300,
-     "maxPrice": 2700,
-     "marketCount": 3,
-     "change": -250
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3000,
-     "minPrice": 2800,
-     "maxPrice": 3000,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2450,
+     "minPrice": 2450,
+     "maxPrice": 2450,
      "marketCount": 1,
-     "change": 0
-    }
-   }
-  },
-  "Gujarat": {
-   "file": "states/gujarat.json",
-   "districts": [
-    "Ahmedabad",
-    "Amreli",
-    "Anand",
-    "Banaskanth",
-    "Bharuch",
-    "Bhavnagar",
-    "Botad",
-    "Dahod",
-    "Devbhumi Dwarka",
-    "Gandhinagar",
-    "Gir Somnath",
-    "Jamnagar",
-    "Junagarh",
-    "Kachchh",
-    "Kheda",
-    "Mehsana",
-    "Morbi",
-    "Navsari",
-    "Panchmahals",
-    "Patan",
-    "Rajkot",
-    "Sabarkantha",
-    "Surat",
-    "Surendranagar",
-    "Vadodara(Baroda)"
-   ],
-   "rates": {
-    "wheat": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2895,
-     "minPrice": 1545,
-     "maxPrice": 3640,
-     "marketCount": 47,
-     "change": -5
-    },
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2480,
-     "minPrice": 1900,
-     "maxPrice": 4605,
-     "marketCount": 23,
-     "change": -151
-    },
-    "mustard": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7885,
-     "minPrice": 5500,
-     "maxPrice": 8605,
-     "marketCount": 11,
-     "change": 135
-    },
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1250,
-     "minPrice": 250,
-     "maxPrice": 2000,
-     "marketCount": 19,
-     "change": 50
-    },
-    "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2750,
-     "minPrice": 2250,
-     "maxPrice": 3300,
-     "marketCount": 13,
-     "change": 0
-    },
-    "chana": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 6750,
-     "minPrice": 2000,
-     "maxPrice": 10160,
-     "marketCount": 24,
-     "change": -45
-    },
-    "bajra": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2740,
-     "minPrice": 1500,
-     "maxPrice": 4500,
-     "marketCount": 30,
-     "change": 5
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2050,
-     "minPrice": 400,
-     "maxPrice": 4000,
-     "marketCount": 20,
-     "change": 50
-    },
-    "soybean": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7020,
-     "minPrice": 5000,
-     "maxPrice": 7680,
-     "marketCount": 16,
-     "change": -35
-    }
-   }
-  },
-  "Haryana": {
-   "file": "states/haryana.json",
-   "districts": [
-    "Ambala",
-    "Faridabad",
-    "Fatehabad",
-    "Gurgaon",
-    "Hissar",
-    "Jhajar",
-    "Jind",
-    "Kaithal",
-    "Karnal",
-    "Kurukshetra",
-    "Mahendragarh-Narnaul",
-    "Palwal",
-    "Panchkula",
-    "Panipat",
-    "Rewari",
-    "Rohtak",
-    "Sirsa",
-    "Sonipat",
-    "Yamuna Nagar"
-   ],
-   "rates": {
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 5450,
-     "minPrice": 4250,
-     "maxPrice": 5935,
-     "marketCount": 9,
-     "change": -25
-    },
-    "mustard": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 8550,
-     "minPrice": 7751,
-     "maxPrice": 9500,
-     "marketCount": 2,
-     "change": 300
-    },
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1000,
-     "minPrice": 400,
-     "maxPrice": 3000,
-     "marketCount": 42,
-     "change": 0
-    },
-    "bajra": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2575,
-     "minPrice": 2521,
-     "maxPrice": 2700,
-     "marketCount": 3,
-     "change": 23
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2600,
-     "minPrice": 1000,
-     "maxPrice": 6000,
-     "marketCount": 39,
-     "change": -50
+     "change": 13
     }
    }
   },
   "Himachal Pradesh": {
    "file": "states/himachal-pradesh.json",
    "districts": [
-    "Chamba",
-    "Hamirpur",
-    "Kangra",
-    "Kullu",
-    "Mandi",
-    "Shimla",
-    "Solan",
-    "Una"
+    "Kullu"
    ],
    "rates": {
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1200,
-     "minPrice": 300,
-     "maxPrice": 2000,
-     "marketCount": 17,
-     "change": 0
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3000,
-     "minPrice": 2000,
-     "maxPrice": 4000,
-     "marketCount": 17,
-     "change": -200
-    }
-   }
-  },
-  "Jammu and Kashmir": {
-   "file": "states/jammu-and-kashmir.json",
-   "districts": [
-    "Anantnag",
-    "Kathua",
-    "Srinagar",
-    "Udhampur"
-   ],
-   "rates": {
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 900,
-     "minPrice": 600,
-     "maxPrice": 1200,
-     "marketCount": 4,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 1400,
+     "minPrice": 800,
+     "maxPrice": 2500,
+     "marketCount": 1,
      "change": 200
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3150,
-     "minPrice": 2500,
-     "maxPrice": 3500,
-     "marketCount": 4,
-     "change": -300
-    }
-   }
-  },
-  "Karnataka": {
-   "file": "states/karnataka.json",
-   "districts": [
-    "Bagalkot",
-    "Belagavi",
-    "Bengaluru",
-    "Chamarajanagar",
-    "Chikkamagaluru",
-    "Chitradurga",
-    "Dakshina Kannada",
-    "Davangere",
-    "Dharwad",
-    "Haveri",
-    "Kalaburagi",
-    "Kodagu",
-    "Kolar",
-    "Koppal",
-    "Mandya",
-    "Mysuru",
-    "Raichur",
-    "Shivamogga",
-    "Udupi",
-    "Uttara Kannada",
-    "Vijayanagara",
-    "Vijayapura"
-   ],
-   "rates": {
-    "wheat": {
-     "asOf": "2026-12-19",
+     "asOf": "2026-12-20",
      "pricePerQuintal": 3100,
-     "minPrice": 2600,
-     "maxPrice": 3600,
-     "marketCount": 3,
-     "change": 40
-    },
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3167,
-     "minPrice": 2000,
-     "maxPrice": 5090,
-     "marketCount": 13,
-     "change": -266
-    },
-    "mustard": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 5529,
-     "minPrice": 5529,
-     "maxPrice": 5529,
-     "marketCount": 1,
-     "change": -3807
-    },
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1600,
-     "minPrice": 600,
-     "maxPrice": 4000,
-     "marketCount": 8,
-     "change": -300
-    },
-    "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3050,
-     "minPrice": 1930,
-     "maxPrice": 3300,
-     "marketCount": 14,
-     "change": -9
-    },
-    "chana": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7500,
-     "minPrice": 3110,
-     "maxPrice": 8860,
-     "marketCount": 3,
-     "change": 383
-    },
-    "bajra": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3038,
-     "minPrice": 2955,
+     "minPrice": 3000,
      "maxPrice": 3200,
-     "marketCount": 2,
-     "change": -120
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2800,
-     "minPrice": 500,
-     "maxPrice": 4800,
-     "marketCount": 8,
-     "change": -300
-    },
-    "soybean": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7196,
-     "minPrice": 4830,
-     "maxPrice": 7700,
-     "marketCount": 3,
-     "change": -178
+     "marketCount": 1,
+     "change": 100
     }
    }
   },
   "Keralam": {
    "file": "states/keralam.json",
    "districts": [
-    "Alappuzha",
     "Ernakulam",
-    "Idukki",
-    "Kannur",
-    "Kottayam",
-    "Kozhikode(Calicut)",
-    "Malappuram",
-    "Palakad",
-    "Thirssur",
-    "Thiruvananthapuram",
-    "Wayanad"
+    "Kozhikode(Calicut)"
    ],
    "rates": {
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3130,
-     "minPrice": 3120,
-     "maxPrice": 3140,
-     "marketCount": 1,
-     "change": 0
-    },
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3500,
-     "minPrice": 2000,
-     "maxPrice": 6000,
-     "marketCount": 17,
-     "change": 250
-    },
-    "chana": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 9850,
-     "minPrice": 9000,
-     "maxPrice": 11000,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 3150,
+     "minPrice": 2400,
+     "maxPrice": 4400,
      "marketCount": 2,
-     "change": 0
+     "change": -350
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 5100,
-     "minPrice": 3250,
-     "maxPrice": 17500,
-     "marketCount": 18,
-     "change": -150
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 5400,
+     "minPrice": 5000,
+     "maxPrice": 5600,
+     "marketCount": 2,
+     "change": 300
     }
    }
   },
   "Madhya Pradesh": {
    "file": "states/madhya-pradesh.json",
    "districts": [
-    "Agar Malwa",
     "Alirajpur",
-    "Anupur",
-    "Ashoknagar",
-    "Badwani",
-    "Balaghat",
-    "Betul",
     "Bhind",
-    "Bhopal",
-    "Burhanpur",
-    "Chhatarpur",
     "Chhindwara",
-    "Damoh",
-    "Datia",
-    "Dewas",
-    "Dhar",
-    "Dindori",
-    "Guna",
-    "Gwalior",
-    "Harda",
-    "Indore",
-    "Jabalpur",
-    "Jhabua",
     "Katni",
     "Khandwa",
-    "Khargone",
     "Maihar",
     "Mandla",
-    "Mandsaur",
-    "Mauganj",
-    "Morena",
-    "Narmadapuram",
-    "Narsinghpur",
-    "Neemuch",
-    "Niwadi",
-    "Pandhurna",
-    "Raisen",
     "Rajgarh",
-    "Ratlam",
-    "Rewa",
     "Sagar",
     "Satna",
-    "Sehore",
     "Seoni",
-    "Shajapur",
-    "Shehdol",
-    "Sheopur",
-    "Shivpuri",
-    "Sidhi",
-    "Singroli",
-    "Tikamgarh",
-    "Ujjain",
-    "Umariya",
     "Vidisha"
    ],
    "rates": {
     "wheat": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2718,
-     "minPrice": 1290,
-     "maxPrice": 5760,
-     "marketCount": 160,
-     "change": 18
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2525,
+     "minPrice": 2450,
+     "maxPrice": 2600,
+     "marketCount": 2,
+     "change": -193
     },
     "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2401,
-     "minPrice": 95,
-     "maxPrice": 5200,
-     "marketCount": 45,
-     "change": -42
-    },
-    "mustard": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7350,
-     "minPrice": 2500,
-     "maxPrice": 8801,
-     "marketCount": 42,
-     "change": -436
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2350,
+     "minPrice": 1903,
+     "maxPrice": 4000,
+     "marketCount": 5,
+     "change": -51
     },
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 955,
-     "minPrice": 145,
-     "maxPrice": 1650,
-     "marketCount": 14,
-     "change": 15
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 4,
+     "minPrice": 4,
+     "maxPrice": 4,
+     "marketCount": 1,
+     "change": -951
     },
     "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2600,
-     "minPrice": 1908,
-     "maxPrice": 3000,
-     "marketCount": 119,
-     "change": 0
-    },
-    "chana": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 6913,
-     "minPrice": 2600,
-     "maxPrice": 10200,
-     "marketCount": 69,
-     "change": 13
-    },
-    "bajra": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2578,
-     "minPrice": 2400,
-     "maxPrice": 2652,
-     "marketCount": 9,
-     "change": 6
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1782,
-     "minPrice": 100,
-     "maxPrice": 4738,
-     "marketCount": 35,
-     "change": 178
-    },
-    "soybean": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7138,
-     "minPrice": 1000,
-     "maxPrice": 9300,
-     "marketCount": 107,
-     "change": -8
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2601,
+     "minPrice": 2395,
+     "maxPrice": 2651,
+     "marketCount": 5,
+     "change": 1
     }
    }
   },
@@ -831,314 +269,97 @@
    "file": "states/maharashtra.json",
    "districts": [
     "Ahilyanagar",
-    "Akola",
-    "Amarawati",
-    "Beed",
-    "Bhandara",
-    "Buldhana",
-    "Chandrapur",
-    "Chattrapati Sambhajinagar",
-    "Dharashiv",
-    "Dhule",
-    "Gadchiroli",
-    "Gondiya",
-    "Hingoli",
-    "Jalgaon",
-    "Jalna",
-    "Kolhapur",
-    "Latur",
-    "Mumbai",
-    "Nagpur",
-    "Nanded",
-    "Nashik",
-    "Palghar",
-    "Parbhani",
-    "Pune",
-    "Raigad",
-    "Sangli",
-    "Satara",
-    "Solapur",
-    "Wardha",
-    "Washim",
-    "Yavatmal"
+    "Chattrapati Sambhajinagar"
    ],
    "rates": {
     "wheat": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2863,
-     "minPrice": 2200,
-     "maxPrice": 5500,
-     "marketCount": 45,
-     "change": -33
-    },
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3342,
-     "minPrice": 2100,
-     "maxPrice": 4230,
-     "marketCount": 14,
-     "change": -165
-    },
-    "mustard": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 10750,
-     "minPrice": 10000,
-     "maxPrice": 115000,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2900,
+     "minPrice": 2700,
+     "maxPrice": 3100,
      "marketCount": 1,
-     "change": 3250
+     "change": 37
     },
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1100,
-     "minPrice": 300,
-     "maxPrice": 2000,
-     "marketCount": 17,
-     "change": -50
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 1200,
+     "minPrice": 600,
+     "maxPrice": 2200,
+     "marketCount": 2,
+     "change": 100
     },
     "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2751,
-     "minPrice": 2300,
-     "maxPrice": 9250,
-     "marketCount": 28,
-     "change": -13
-    },
-    "chana": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7020,
-     "minPrice": 4000,
-     "maxPrice": 9800,
-     "marketCount": 38,
-     "change": 120
-    },
-    "bajra": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2930,
-     "minPrice": 2151,
-     "maxPrice": 4800,
-     "marketCount": 17,
-     "change": -70
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2650,
+     "minPrice": 2600,
+     "maxPrice": 2700,
+     "marketCount": 1,
+     "change": -101
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1850,
-     "minPrice": 150,
-     "maxPrice": 4000,
-     "marketCount": 29,
-     "change": -50
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 1900,
+     "minPrice": 1200,
+     "maxPrice": 2600,
+     "marketCount": 1,
+     "change": 50
     },
     "soybean": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7173,
-     "minPrice": 5500,
-     "maxPrice": 8150,
-     "marketCount": 70,
-     "change": -27
-    }
-   }
-  },
-  "NCT of Delhi": {
-   "file": "states/nct-of-delhi.json",
-   "districts": [
-    "Delhi"
-   ],
-   "rates": {
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 982,
-     "minPrice": 100,
-     "maxPrice": 1800,
-     "marketCount": 2,
-     "change": -68
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2469,
-     "minPrice": 750,
-     "maxPrice": 4000,
-     "marketCount": 2,
-     "change": -731
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 6800,
+     "minPrice": 6500,
+     "maxPrice": 7100,
+     "marketCount": 1,
+     "change": -373
     }
    }
   },
   "Odisha": {
    "file": "states/odisha.json",
    "districts": [
-    "Angul",
-    "Bargarh",
-    "Bhadrak",
-    "Bolangir",
-    "Boudh",
     "Dhenkanal",
-    "Jagatsinghpur",
-    "Jharsuguda",
-    "Kalahandi",
-    "Koraput",
-    "Mayurbhanja",
-    "Nuapada",
-    "Sambalpur",
-    "Sonepur",
-    "Sundergarh"
+    "Jharsuguda"
    ],
    "rates": {
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1800,
-     "minPrice": 800,
-     "maxPrice": 3000,
-     "marketCount": 19,
-     "change": 40
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 1850,
+     "minPrice": 1500,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 50
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 4200,
-     "minPrice": 2000,
-     "maxPrice": 7000,
-     "marketCount": 16,
-     "change": 100
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 4400,
+     "minPrice": 3500,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 200
     }
    }
   },
   "Punjab": {
    "file": "states/punjab.json",
    "districts": [
-    "Amritsar",
-    "Bhatinda",
-    "Faridkot",
-    "Ferozpur",
-    "Hoshiarpur",
-    "Jalandhar",
-    "Ludhiana",
-    "Moga",
-    "Muktsar",
-    "Ropar (Rupnagar)",
-    "Sangrur",
-    "Tarntaran"
+    "Hoshiarpur"
    ],
    "rates": {
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 4950,
-     "minPrice": 4200,
-     "maxPrice": 5500,
-     "marketCount": 2,
-     "change": -250
-    },
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 800,
-     "minPrice": 0.01,
-     "maxPrice": 2000,
-     "marketCount": 15,
-     "change": 0
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 1200,
+     "minPrice": 1000,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 400
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3000,
-     "minPrice": 0.01,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 3700,
+     "minPrice": 3000,
      "maxPrice": 4500,
-     "marketCount": 13,
-     "change": 0
-    }
-   }
-  },
-  "Rajasthan": {
-   "file": "states/rajasthan.json",
-   "districts": [
-    "Alwar",
-    "Balotra",
-    "Baran",
-    "Bharatpur",
-    "Bundi",
-    "Chittorgarh",
-    "Dausa",
-    "Deeg",
-    "Ganganagar",
-    "Hanumangarh",
-    "Jaipur",
-    "Jalore",
-    "Jhalawar",
-    "Jhunjhunu",
-    "Kota",
-    "Nagaur",
-    "Pali",
-    "Pratapgarh",
-    "Sikar",
-    "Tonk",
-    "Udaipur"
-   ],
-   "rates": {
-    "wheat": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2751,
-     "minPrice": 2411,
-     "maxPrice": 3200,
-     "marketCount": 30,
-     "change": -9
-    },
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 4300,
-     "minPrice": 1700,
-     "maxPrice": 5350,
-     "marketCount": 7,
-     "change": -150
-    },
-    "mustard": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7661,
-     "minPrice": 6000,
-     "maxPrice": 8751,
-     "marketCount": 26,
-     "change": -439
-    },
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 900,
-     "minPrice": 500,
-     "maxPrice": 2400,
-     "marketCount": 9,
-     "change": -100
-    },
-    "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2650,
-     "minPrice": 2000,
-     "maxPrice": 4400,
-     "marketCount": 19,
-     "change": 11
-    },
-    "chana": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 6900,
-     "minPrice": 4850,
-     "maxPrice": 7210,
-     "marketCount": 16,
-     "change": 150
-    },
-    "bajra": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2527,
-     "minPrice": 2000,
-     "maxPrice": 2800,
-     "marketCount": 15,
-     "change": 2
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2125,
-     "minPrice": 450,
-     "maxPrice": 3600,
-     "marketCount": 8,
-     "change": -175
-    },
-    "soybean": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7000,
-     "minPrice": 3020,
-     "maxPrice": 7350,
-     "marketCount": 15,
-     "change": -135
+     "marketCount": 1,
+     "change": 700
     }
    }
   },
@@ -1170,7 +391,6 @@
     "Thanjavur",
     "The Nilgiris",
     "Theni",
-    "Thenkasi",
     "Thiruchirappalli",
     "Thirupathur",
     "Thiruppur",
@@ -1185,27 +405,27 @@
    ],
    "rates": {
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3550,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 3750,
      "minPrice": 1500,
-     "maxPrice": 10500,
-     "marketCount": 149,
-     "change": -75
+     "maxPrice": 7000,
+     "marketCount": 117,
+     "change": 200
     },
     "onion": {
-     "asOf": "2026-12-19",
+     "asOf": "2026-12-20",
      "pricePerQuintal": 4750,
-     "minPrice": 2500,
-     "maxPrice": 7000,
-     "marketCount": 162,
-     "change": -250
+     "minPrice": 3000,
+     "maxPrice": 6500,
+     "marketCount": 125,
+     "change": 0
     },
     "soybean": {
-     "asOf": "2026-12-19",
+     "asOf": "2026-12-20",
      "pricePerQuintal": 9500,
-     "minPrice": 8000,
+     "minPrice": 9000,
      "maxPrice": 11000,
-     "marketCount": 11,
+     "marketCount": 6,
      "change": 0
     }
    }
@@ -1213,109 +433,25 @@
   "Telangana": {
    "file": "states/telangana.json",
    "districts": [
-    "Adilabad",
-    "Bhadradri Kothagudem",
-    "Bhupalapally",
-    "Hanumakonda",
-    "Hyderabad",
-    "Jagtial",
-    "Jangaon",
-    "Jogulamba Gadwal",
-    "Karimnagar",
-    "Khammam",
-    "Mahbubnagar",
-    "Mancherial",
-    "Medchal Malkajgiri",
-    "Nagarkurnool",
-    "Nalgonda",
-    "Narayanpet",
-    "Nirmal",
-    "Nizamabad",
-    "Peddapalli",
-    "Rajanna Siricilla",
     "Ranga Reddy",
-    "Sangareddy",
-    "Siddipet",
-    "Suryapet",
-    "Vikarabad",
-    "Wanaparthy",
-    "Warangal"
+    "Siddipet"
    ],
    "rates": {
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2900,
-     "minPrice": 1950,
-     "maxPrice": 4342,
-     "marketCount": 38,
-     "change": 100
-    },
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1800,
-     "minPrice": 400,
-     "maxPrice": 3000,
-     "marketCount": 17,
-     "change": 50
-    },
-    "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2730,
-     "minPrice": 2000,
-     "maxPrice": 2944,
-     "marketCount": 8,
-     "change": -193
-    },
-    "chana": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 5656,
-     "minPrice": 5656,
-     "maxPrice": 5656,
-     "marketCount": 1,
-     "change": -597
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3500,
-     "minPrice": 500,
-     "maxPrice": 4800,
-     "marketCount": 12,
-     "change": 200
-    },
-    "soybean": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 7455,
-     "minPrice": 6444,
-     "maxPrice": 7472,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 1350,
+     "minPrice": 800,
+     "maxPrice": 1800,
      "marketCount": 2,
-     "change": 375
-    }
-   }
-  },
-  "Tripura": {
-   "file": "states/tripura.json",
-   "districts": [
-    "Dhalai",
-    "North Tripura",
-    "Sepahijala",
-    "Unokoti"
-   ],
-   "rates": {
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2000,
-     "minPrice": 900,
-     "maxPrice": 3000,
-     "marketCount": 4,
-     "change": 200
+     "change": -450
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 5325,
-     "minPrice": 3300,
-     "maxPrice": 8000,
-     "marketCount": 4,
-     "change": 975
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 3500,
+     "minPrice": 3500,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
     }
    }
   },
@@ -1323,139 +459,131 @@
    "file": "states/uttar-pradesh.json",
    "districts": [
     "Agra",
+    "Ambedkarnagar",
     "Amroha",
+    "Auraiya",
+    "Ayodhya",
+    "Azamgarh",
     "Badaun",
-    "Sambhal"
+    "Bahraich",
+    "Banda",
+    "Barabanki",
+    "Bareilly",
+    "Basti",
+    "Bhadohi(Sant Ravi Nagar)",
+    "Bulandshahar",
+    "Chitrakut",
+    "Deoria",
+    "Etawah",
+    "Farukhabad",
+    "Fatehpur",
+    "Firozabad",
+    "Ghaziabad",
+    "Gorakhpur",
+    "Hardoi",
+    "Jaunpur",
+    "Kannuj",
+    "Kanpur",
+    "Kanpur Dehat",
+    "Kushinagar",
+    "Lakhimpur",
+    "Maharajganj",
+    "Mainpuri",
+    "Mathura",
+    "Pratapgarh",
+    "Prayagraj",
+    "Raebarelli",
+    "Rampur",
+    "Saharanpur",
+    "Sant Kabir Nagar",
+    "Shahjahanpur",
+    "Shravasti",
+    "Siddharth Nagar",
+    "Sonbhadra",
+    "Unnao",
+    "Varanasi"
    ],
    "rates": {
     "wheat": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2590,
-     "minPrice": 2580,
-     "maxPrice": 2600,
-     "marketCount": 1,
-     "change": -10
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2600,
+     "minPrice": 2500,
+     "maxPrice": 2795,
+     "marketCount": 13,
+     "change": 10
     },
     "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3400,
-     "minPrice": 2500,
-     "maxPrice": 4200,
-     "marketCount": 3,
-     "change": 959
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2350,
+     "minPrice": 1800,
+     "maxPrice": 4510,
+     "marketCount": 37,
+     "change": -1050
+    },
+    "mustard": {
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 7000,
+     "minPrice": 7000,
+     "maxPrice": 7000,
+     "marketCount": 1,
+     "change": 0
     },
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 705,
-     "minPrice": 500,
-     "maxPrice": 830,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 625,
+     "minPrice": 450,
+     "maxPrice": 1300,
+     "marketCount": 16,
+     "change": -80
+    },
+    "maize": {
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2851,
+     "minPrice": 2850,
+     "maxPrice": 2875,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bajra": {
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2600,
+     "minPrice": 2350,
+     "maxPrice": 2600,
      "marketCount": 3,
-     "change": 105
+     "change": 0
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3050,
-     "minPrice": 3000,
-     "maxPrice": 3100,
-     "marketCount": 1,
-     "change": 463
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 2363,
+     "minPrice": 1800,
+     "maxPrice": 4000,
+     "marketCount": 7,
+     "change": -687
     }
    }
   },
   "Uttarakhand": {
    "file": "states/uttarakhand.json",
    "districts": [
-    "Champawat",
     "Dehradoon",
-    "Garhwal (Pauri)",
-    "Haridwar",
-    "Udhamsinghnagar"
+    "Haridwar"
    ],
    "rates": {
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2441,
-     "minPrice": 1600,
-     "maxPrice": 3000,
-     "marketCount": 5,
-     "change": 0
-    },
     "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 965,
-     "minPrice": 450,
-     "maxPrice": 1700,
-     "marketCount": 10,
-     "change": -35
-    },
-    "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2515,
-     "minPrice": 2311,
-     "maxPrice": 2700,
-     "marketCount": 1,
-     "change": 0
-    },
-    "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2700,
-     "minPrice": 1800,
-     "maxPrice": 6500,
-     "marketCount": 6,
-     "change": -25
-    }
-   }
-  },
-  "West Bengal": {
-   "file": "states/west-bengal.json",
-   "districts": [
-    "Bankura",
-    "Darjeeling",
-    "Hooghly",
-    "North 24 Parganas",
-    "Paschim Bardhaman",
-    "Puruliya"
-   ],
-   "rates": {
-    "wheat": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2725,
-     "minPrice": 2585,
-     "maxPrice": 2850,
-     "marketCount": 4,
-     "change": 25
-    },
-    "paddy": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2461,
-     "minPrice": 2440,
-     "maxPrice": 3200,
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 700,
+     "minPrice": 500,
+     "maxPrice": 800,
      "marketCount": 2,
-     "change": 0
-    },
-    "mustard": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 6675,
-     "minPrice": 6200,
-     "maxPrice": 7000,
-     "marketCount": 4,
-     "change": 125
-    },
-    "potato": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 1060,
-     "minPrice": 620,
-     "maxPrice": 1600,
-     "marketCount": 9,
-     "change": -8
+     "change": -265
     },
     "onion": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 3225,
-     "minPrice": 2000,
-     "maxPrice": 4500,
-     "marketCount": 8,
-     "change": -175
+     "asOf": "2026-12-20",
+     "pricePerQuintal": 1800,
+     "minPrice": 1500,
+     "maxPrice": 1800,
+     "marketCount": 1,
+     "change": -900
     }
    }
   }
