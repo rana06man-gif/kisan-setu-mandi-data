@@ -1,79 +1,519 @@
 {
  "source": "Agmarknet via data.gov.in (Current Daily Price of Various Commodities from Various Markets)",
  "unit": "INR per quintal; pricePerQuintal is the median modal price across markets on asOf",
- "generatedAt": "2026-12-27T11:24:01.083Z",
+ "generatedAt": "2026-12-27T11:27:49.392Z",
  "india": {
   "paddy": {
    "asOf": "2026-12-27",
-   "pricePerQuintal": 2450,
+   "pricePerQuintal": 2453,
    "minPrice": 1500,
    "maxPrice": 5800,
-   "marketCount": 258,
+   "marketCount": 243,
    "change": 0
   },
-  "maize": {
+  "potato": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 1600,
+   "minPrice": 200,
+   "maxPrice": 7000,
+   "marketCount": 395,
+   "change": -225
+  },
+  "chilli_dry": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 17000,
+   "minPrice": 2500,
+   "maxPrice": 26000,
+   "marketCount": 7,
+   "change": 0
+  },
+  "tomato": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 1800,
+   "minPrice": 200,
+   "maxPrice": 5000,
+   "marketCount": 251,
+   "change": 0
+  },
+  "wheat": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 2721,
+   "minPrice": 1980,
+   "maxPrice": 9200,
+   "marketCount": 204,
+   "change": 0
+  },
+  "green_chilli": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 5450,
+   "minPrice": 900,
+   "maxPrice": 12000,
+   "marketCount": 206,
+   "change": 0
+  },
+  "mustard": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 8025,
+   "minPrice": 5110,
+   "maxPrice": 11500,
+   "marketCount": 49,
+   "change": -15
+  },
+  "radish": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 2500,
+   "minPrice": 300,
+   "maxPrice": 5000,
+   "marketCount": 178,
+   "change": 0
+  },
+  "brinjal": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3000,
+   "minPrice": 300,
+   "maxPrice": 10000,
+   "marketCount": 237,
+   "change": 0
+  },
+  "bitter_gourd": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4600,
+   "minPrice": 800,
+   "maxPrice": 12000,
+   "marketCount": 199,
+   "change": 0
+  },
+  "bajra": {
    "asOf": "2026-12-27",
    "pricePerQuintal": 2600,
+   "minPrice": 1500,
+   "maxPrice": 5500,
+   "marketCount": 81,
+   "change": -1
+  },
+  "ginger": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 7500,
+   "minPrice": 250,
+   "maxPrice": 18000,
+   "marketCount": 152,
+   "change": 0
+  },
+  "peas_dry": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3100,
+   "minPrice": 1000,
+   "maxPrice": 4500,
+   "marketCount": 6,
+   "change": 0
+  },
+  "rice": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3275,
    "minPrice": 2000,
-   "maxPrice": 4000,
-   "marketCount": 142,
-   "change": 5
+   "maxPrice": 8900,
+   "marketCount": 13,
+   "change": 0
+  },
+  "lemon": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 10000,
+   "minPrice": 400,
+   "maxPrice": 20000,
+   "marketCount": 165,
+   "change": 0
+  },
+  "sweet_potato": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4500,
+   "minPrice": 2000,
+   "maxPrice": 8000,
+   "marketCount": 91,
+   "change": 0
+  },
+  "bottle_gourd": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 2000,
+   "minPrice": 500,
+   "maxPrice": 5000,
+   "marketCount": 197,
+   "change": 0
+  },
+  "cabbage": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 2500,
+   "minPrice": 100,
+   "maxPrice": 7300,
+   "marketCount": 192,
+   "change": 0
+  },
+  "capsicum": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 6275,
+   "minPrice": 1000,
+   "maxPrice": 9200,
+   "marketCount": 91,
+   "change": 0
+  },
+  "carrot": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4750,
+   "minPrice": 500,
+   "maxPrice": 8000,
+   "marketCount": 175,
+   "change": 0
+  },
+  "cucumber": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3750,
+   "minPrice": 400,
+   "maxPrice": 10000,
+   "marketCount": 123,
+   "change": 0
+  },
+  "cauliflower": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3000,
+   "minPrice": 400,
+   "maxPrice": 7800,
+   "marketCount": 176,
+   "change": 0
+  },
+  "onion": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3300,
+   "minPrice": 75,
+   "maxPrice": 19000,
+   "marketCount": 393,
+   "change": -100
+  },
+  "okra": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3050,
+   "minPrice": 800,
+   "maxPrice": 8000,
+   "marketCount": 206,
+   "change": 0
+  },
+  "ridge_gourd": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4500,
+   "minPrice": 1450,
+   "maxPrice": 8000,
+   "marketCount": 171,
+   "change": 0
+  },
+  "pumpkin": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 2200,
+   "minPrice": 500,
+   "maxPrice": 5000,
+   "marketCount": 181,
+   "change": 0
+  },
+  "spinach": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 1350,
+   "minPrice": 400,
+   "maxPrice": 2300,
+   "marketCount": 8,
+   "change": 0
+  },
+  "garlic": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 22000,
+   "minPrice": 4000,
+   "maxPrice": 34000,
+   "marketCount": 90,
+   "change": 0
+  },
+  "guava": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 7000,
+   "minPrice": 1000,
+   "maxPrice": 11000,
+   "marketCount": 109,
+   "change": 0
   },
   "chana": {
    "asOf": "2026-12-27",
    "pricePerQuintal": 6800,
    "minPrice": 1500,
    "maxPrice": 15296,
-   "marketCount": 107,
+   "marketCount": 108,
    "change": 0
   },
-  "bajra": {
+  "groundnut": {
    "asOf": "2026-12-27",
-   "pricePerQuintal": 2599,
-   "minPrice": 1500,
-   "maxPrice": 5500,
-   "marketCount": 85,
-   "change": -1
+   "pricePerQuintal": 7500,
+   "minPrice": 4500,
+   "maxPrice": 12000,
+   "marketCount": 44,
+   "change": 0
   },
-  "onion": {
+  "maize": {
    "asOf": "2026-12-27",
-   "pricePerQuintal": 3200,
-   "minPrice": 75,
-   "maxPrice": 19000,
-   "marketCount": 372,
-   "change": -100
+   "pricePerQuintal": 2588,
+   "minPrice": 2000,
+   "maxPrice": 4000,
+   "marketCount": 130,
+   "change": 5
   },
-  "potato": {
+  "cotton": {
    "asOf": "2026-12-27",
-   "pricePerQuintal": 1400,
-   "minPrice": 100,
-   "maxPrice": 7000,
-   "marketCount": 367,
-   "change": -225
+   "pricePerQuintal": 9300,
+   "minPrice": 7000,
+   "maxPrice": 16851,
+   "marketCount": 19,
+   "change": 0
+  },
+  "jowar": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 2835,
+   "minPrice": 2551,
+   "maxPrice": 3900,
+   "marketCount": 3,
+   "change": 0
+  },
+  "sesame": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 13050,
+   "minPrice": 12100,
+   "maxPrice": 13800,
+   "marketCount": 2,
+   "change": 0
   },
   "soybean": {
    "asOf": "2026-12-27",
    "pricePerQuintal": 7250,
    "minPrice": 3100,
    "maxPrice": 12000,
-   "marketCount": 133,
+   "marketCount": 131,
    "change": 0
   },
-  "wheat": {
+  "green_peas": {
    "asOf": "2026-12-27",
-   "pricePerQuintal": 2725,
-   "minPrice": 1980,
-   "maxPrice": 9200,
-   "marketCount": 215,
+   "pricePerQuintal": 5500,
+   "minPrice": 1100,
+   "maxPrice": 11000,
+   "marketCount": 81,
    "change": 0
   },
-  "mustard": {
+  "coriander_leaves": {
    "asOf": "2026-12-27",
-   "pricePerQuintal": 8010,
-   "minPrice": 5110,
-   "maxPrice": 11500,
-   "marketCount": 49,
-   "change": -15
+   "pricePerQuintal": 4300,
+   "minPrice": 800,
+   "maxPrice": 8500,
+   "marketCount": 159,
+   "change": 0
+  },
+  "methi_leaves": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 1650,
+   "minPrice": 900,
+   "maxPrice": 3000,
+   "marketCount": 6,
+   "change": 0
+  },
+  "amla": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 6500,
+   "minPrice": 1500,
+   "maxPrice": 12000,
+   "marketCount": 75,
+   "change": 0
+  },
+  "papaya": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3750,
+   "minPrice": 500,
+   "maxPrice": 6600,
+   "marketCount": 140,
+   "change": 0
+  },
+  "beetroot": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4000,
+   "minPrice": 600,
+   "maxPrice": 7000,
+   "marketCount": 152,
+   "change": 0
+  },
+  "drumstick": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 11500,
+   "minPrice": 1000,
+   "maxPrice": 18000,
+   "marketCount": 144,
+   "change": 0
+  },
+  "pomegranate": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 15500,
+   "minPrice": 1000,
+   "maxPrice": 24000,
+   "marketCount": 40,
+   "change": 0
+  },
+  "banana": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 5500,
+   "minPrice": 750,
+   "maxPrice": 15000,
+   "marketCount": 170,
+   "change": 0
+  },
+  "pointed_gourd": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3000,
+   "minPrice": 2000,
+   "maxPrice": 6000,
+   "marketCount": 3,
+   "change": 0
+  },
+  "guar": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 5750,
+   "minPrice": 900,
+   "maxPrice": 12000,
+   "marketCount": 10,
+   "change": 0
+  },
+  "arhar": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 6000,
+   "minPrice": 4000,
+   "maxPrice": 9671,
+   "marketCount": 26,
+   "change": 0
+  },
+  "muskmelon": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4125,
+   "minPrice": 700,
+   "maxPrice": 8000,
+   "marketCount": 10,
+   "change": 0
+  },
+  "watermelon": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 2250,
+   "minPrice": 500,
+   "maxPrice": 4000,
+   "marketCount": 25,
+   "change": 0
+  },
+  "mosambi": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 5125,
+   "minPrice": 1000,
+   "maxPrice": 8000,
+   "marketCount": 40,
+   "change": 0
+  },
+  "orange": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 8000,
+   "minPrice": 2000,
+   "maxPrice": 16000,
+   "marketCount": 33,
+   "change": 0
+  },
+  "apple": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 18250,
+   "minPrice": 3500,
+   "maxPrice": 30000,
+   "marketCount": 33,
+   "change": 0
+  },
+  "beans": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4750,
+   "minPrice": 1700,
+   "maxPrice": 11000,
+   "marketCount": 147,
+   "change": 0
+  },
+  "pineapple": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 5750,
+   "minPrice": 1600,
+   "maxPrice": 12000,
+   "marketCount": 18,
+   "change": 0
+  },
+  "sapota": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4500,
+   "minPrice": 2000,
+   "maxPrice": 8000,
+   "marketCount": 68,
+   "change": 0
+  },
+  "grapes": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 9500,
+   "minPrice": 4000,
+   "maxPrice": 24000,
+   "marketCount": 31,
+   "change": 0
+  },
+  "kinnow": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 3000,
+   "minPrice": 1200,
+   "maxPrice": 5000,
+   "marketCount": 6,
+   "change": 0
+  },
+  "colacasia": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 5950,
+   "minPrice": 1000,
+   "maxPrice": 8400,
+   "marketCount": 68,
+   "change": 0
+  },
+  "mushroom": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 23500,
+   "minPrice": 14000,
+   "maxPrice": 30000,
+   "marketCount": 28,
+   "change": 0
+  },
+  "mango": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 10000,
+   "minPrice": 5000,
+   "maxPrice": 15000,
+   "marketCount": 2,
+   "change": 0
+  },
+  "ragi": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 4768,
+   "minPrice": 3535,
+   "maxPrice": 6000,
+   "marketCount": 2,
+   "change": 0
+  },
+  "castor": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 7200,
+   "minPrice": 7200,
+   "maxPrice": 7200,
+   "marketCount": 1,
+   "change": 0
+  },
+  "coriander_seed": {
+   "asOf": "2026-12-27",
+   "pricePerQuintal": 8000,
+   "minPrice": 7000,
+   "maxPrice": 9000,
+   "marketCount": 1,
+   "change": 0
   }
  },
  "states": {
@@ -83,6 +523,7 @@
     "Alluri Sitharama Raju",
     "Anakapally",
     "Ananthapuramu",
+    "Annamayya",
     "Bapatla",
     "Chittor",
     "Dr.B.R.A.Konaseema",
@@ -109,12 +550,20 @@
     "YSR Kadapa"
    ],
    "rates": {
+    "bajra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2800,
+     "minPrice": 2600,
+     "maxPrice": 3000,
+     "marketCount": 2,
+     "change": 0
+    },
     "paddy": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 2445,
      "minPrice": 1500,
-     "maxPrice": 4100,
-     "marketCount": 67,
+     "maxPrice": 3466.6658,
+     "marketCount": 51,
      "change": 0
     },
     "maize": {
@@ -122,23 +571,87 @@
      "pricePerQuintal": 2500,
      "minPrice": 2000,
      "maxPrice": 3000,
-     "marketCount": 31,
+     "marketCount": 27,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 975,
+     "minPrice": 700,
+     "maxPrice": 1300,
+     "marketCount": 4,
+     "change": 0
+    },
+    "cotton": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8000,
+     "minPrice": 7000,
+     "maxPrice": 9000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3650,
+     "minPrice": 2300,
+     "maxPrice": 4900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "chilli_dry": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 19600,
+     "minPrice": 19600,
+     "maxPrice": 19600,
+     "marketCount": 1,
+     "change": 0
+    },
+    "ragi": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6000,
+     "minPrice": 6000,
+     "maxPrice": 6000,
+     "marketCount": 1,
      "change": 0
     },
     "chana": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 6400,
+     "pricePerQuintal": 6600,
      "minPrice": 5900,
      "maxPrice": 7600,
-     "marketCount": 12,
+     "marketCount": 13,
      "change": -175
     },
-    "bajra": {
+    "jowar": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 2800,
-     "minPrice": 2600,
-     "maxPrice": 3000,
-     "marketCount": 2,
+     "pricePerQuintal": 3700,
+     "minPrice": 3500,
+     "maxPrice": 3900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "arhar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7900,
+     "minPrice": 7650,
+     "maxPrice": 8600,
+     "marketCount": 1,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 2000,
+     "maxPrice": 4500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "groundnut": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9000,
+     "minPrice": 8000,
+     "maxPrice": 10000,
+     "marketCount": 1,
      "change": 0
     },
     "potato": {
@@ -176,21 +689,181 @@
     "Tinsukia"
    ],
    "rates": {
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 4000,
+     "maxPrice": 6000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2500,
+     "maxPrice": 4500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6500,
+     "minPrice": 6000,
+     "maxPrice": 7000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 800,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "beetroot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4750,
+     "minPrice": 2500,
+     "maxPrice": 7000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2000,
+     "maxPrice": 5500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1800,
+     "maxPrice": 2500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2250,
+     "minPrice": 1800,
+     "maxPrice": 3000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3100,
+     "minPrice": 2000,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1500,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 0
+    },
     "potato": {
-     "asOf": "2026-12-26",
+     "asOf": "2026-12-27",
      "pricePerQuintal": 1500,
-     "minPrice": 850,
+     "minPrice": 700,
      "maxPrice": 2800,
      "marketCount": 4,
-     "change": 325
+     "change": 0
     },
     "onion": {
-     "asOf": "2026-12-26",
+     "asOf": "2026-12-27",
      "pricePerQuintal": 3600,
      "minPrice": 3000,
      "maxPrice": 5000,
      "marketCount": 4,
-     "change": 250
+     "change": 0
+    },
+    "ridge_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 1700,
+     "maxPrice": 4000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "garlic": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 14500,
+     "minPrice": 7500,
+     "maxPrice": 17000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3250,
+     "minPrice": 2500,
+     "maxPrice": 4000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5200,
+     "minPrice": 5000,
+     "maxPrice": 5500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1250,
+     "minPrice": 800,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1650,
+     "minPrice": 1000,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 2500,
+     "maxPrice": 8000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 4200,
+     "maxPrice": 6000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "coriander_seed": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8000,
+     "minPrice": 7000,
+     "maxPrice": 9000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "beans": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2850,
+     "minPrice": 2000,
+     "maxPrice": 3500,
+     "marketCount": 2,
+     "change": 0
     },
     "wheat": {
      "asOf": "2026-12-26",
@@ -207,6 +880,7 @@
    "districts": [
     "Banka",
     "Begusarai",
+    "Bhagalpur",
     "Bhojpur",
     "Buxar",
     "Chhapra",
@@ -223,21 +897,77 @@
     "West Chambaran"
    ],
    "rates": {
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2500,
+     "minPrice": 2400,
+     "maxPrice": 2600,
+     "marketCount": 1,
+     "change": 0
+    },
+    "potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 350,
+     "maxPrice": 1700,
+     "marketCount": 8,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1900,
+     "minPrice": 1900,
+     "maxPrice": 1900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2500,
+     "minPrice": 2200,
+     "maxPrice": 2700,
+     "marketCount": 1,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1700,
+     "minPrice": 1700,
+     "maxPrice": 1700,
+     "marketCount": 1,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 900,
+     "minPrice": 900,
+     "maxPrice": 900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "apple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 10000,
+     "minPrice": 10000,
+     "maxPrice": 10000,
+     "marketCount": 1,
+     "change": 0
+    },
     "onion": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 3100,
-     "minPrice": 2050,
+     "pricePerQuintal": 3000,
+     "minPrice": 2000,
      "maxPrice": 4687,
      "marketCount": 8,
      "change": 0
     },
-    "potato": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 1100,
-     "minPrice": 350,
-     "maxPrice": 1700,
-     "marketCount": 7,
-     "change": -300
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 1700,
+     "maxPrice": 1900,
+     "marketCount": 1,
+     "change": 0
     },
     "paddy": {
      "asOf": "2026-12-26",
@@ -271,6 +1001,46 @@
     "Chandigarh"
    ],
    "rates": {
+    "apple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 10000,
+     "minPrice": 5000,
+     "maxPrice": 12000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1700,
+     "minPrice": 1500,
+     "maxPrice": 1800,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 1000,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1200,
+     "minPrice": 800,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3800,
+     "minPrice": 2500,
+     "maxPrice": 4000,
+     "marketCount": 1,
+     "change": 0
+    },
     "potato": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 700,
@@ -279,11 +1049,147 @@
      "marketCount": 1,
      "change": 0
     },
+    "mosambi": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 4000,
+     "maxPrice": 5000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "orange": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7000,
+     "minPrice": 4000,
+     "maxPrice": 7500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1000,
+     "minPrice": 800,
+     "maxPrice": 1200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 1500,
+     "maxPrice": 2000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4300,
+     "minPrice": 4000,
+     "maxPrice": 4500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "pomegranate": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 12000,
+     "minPrice": 8000,
+     "maxPrice": 14000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "watermelon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2500,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 800,
+     "minPrice": 400,
+     "maxPrice": 900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1700,
+     "minPrice": 1200,
+     "maxPrice": 1800,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3300,
+     "minPrice": 2500,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 900,
+     "minPrice": 800,
+     "maxPrice": 1000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "grapes": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 12000,
+     "minPrice": 8000,
+     "maxPrice": 14000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "sapota": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 2000,
+     "maxPrice": 4500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3200,
+     "minPrice": 2500,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2800,
+     "minPrice": 2500,
+     "maxPrice": 3000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 800,
+     "minPrice": 500,
+     "maxPrice": 900,
+     "marketCount": 1,
+     "change": 0
+    },
     "onion": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 2000,
      "minPrice": 800,
      "maxPrice": 2300,
+     "marketCount": 1,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1000,
+     "minPrice": 400,
+     "maxPrice": 1200,
      "marketCount": 1,
      "change": 0
     }
@@ -319,10 +1225,10 @@
    "rates": {
     "paddy": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 2305,
+     "pricePerQuintal": 2330,
      "minPrice": 2000,
      "maxPrice": 3276,
-     "marketCount": 30,
+     "marketCount": 27,
      "change": 0
     },
     "maize": {
@@ -424,6 +1330,198 @@
     "Vadodara(Baroda)"
    ],
    "rates": {
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2875,
+     "minPrice": 900,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1825,
+     "minPrice": 500,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1150,
+     "minPrice": 100,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "coriander_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 3000,
+     "maxPrice": 3000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 1000,
+     "maxPrice": 6000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1850,
+     "minPrice": 400,
+     "maxPrice": 3000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1075,
+     "minPrice": 200,
+     "maxPrice": 2000,
+     "marketCount": 13,
+     "change": 75
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1538,
+     "minPrice": 1075,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 5000,
+     "maxPrice": 5000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2975,
+     "minPrice": 900,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1500,
+     "maxPrice": 2500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4250,
+     "minPrice": 1500,
+     "maxPrice": 7000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 1000,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1000,
+     "maxPrice": 3000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "pomegranate": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6750,
+     "minPrice": 2000,
+     "maxPrice": 11500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "guar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4725,
+     "minPrice": 900,
+     "maxPrice": 8000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1600,
+     "minPrice": 1400,
+     "maxPrice": 1800,
+     "marketCount": 1,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1500,
+     "maxPrice": 2500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "sweet_potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2500,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1500,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "sapota": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 2000,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "papaya": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1400,
+     "minPrice": 600,
+     "maxPrice": 2200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "orange": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3550,
+     "minPrice": 3100,
+     "maxPrice": 4000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2750,
+     "minPrice": 1000,
+     "maxPrice": 4500,
+     "marketCount": 1,
+     "change": 0
+    },
     "wheat": {
      "asOf": "2026-12-26",
      "pricePerQuintal": 2940,
@@ -439,14 +1537,6 @@
      "maxPrice": 4000,
      "marketCount": 14,
      "change": 294
-    },
-    "potato": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 1000,
-     "minPrice": 200,
-     "maxPrice": 2000,
-     "marketCount": 14,
-     "change": 112
     },
     "onion": {
      "asOf": "2026-12-26",
@@ -524,12 +1614,148 @@
     "Yamuna Nagar"
    ],
    "rates": {
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1625,
+     "minPrice": 1200,
+     "maxPrice": 2000,
+     "marketCount": 4,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1500,
+     "maxPrice": 2500,
+     "marketCount": 3,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 900,
+     "minPrice": 700,
+     "maxPrice": 1000,
+     "marketCount": 3,
+     "change": 0
+    },
     "potato": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 1000,
      "minPrice": 300,
      "maxPrice": 2500,
-     "marketCount": 27,
+     "marketCount": 28,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 2500,
+     "maxPrice": 4000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2500,
+     "maxPrice": 4000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "methi_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2375,
+     "minPrice": 2000,
+     "maxPrice": 3000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "sapota": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5500,
+     "minPrice": 3000,
+     "maxPrice": 6000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "kinnow": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3250,
+     "minPrice": 2500,
+     "maxPrice": 4500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1625,
+     "minPrice": 1500,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1175,
+     "minPrice": 1000,
+     "maxPrice": 1500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "spinach": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1375,
+     "minPrice": 1000,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1000,
+     "minPrice": 600,
+     "maxPrice": 1000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "coriander_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 5000,
+     "maxPrice": 5000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2875,
+     "minPrice": 2000,
+     "maxPrice": 3500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "pomegranate": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 11500,
+     "minPrice": 8000,
+     "maxPrice": 16000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1200,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "mosambi": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 4000,
+     "maxPrice": 5000,
+     "marketCount": 2,
      "change": 0
     },
     "onion": {
@@ -537,7 +1763,127 @@
      "pricePerQuintal": 2500,
      "minPrice": 75,
      "maxPrice": 6000,
-     "marketCount": 29,
+     "marketCount": 30,
+     "change": 0
+    },
+    "garlic": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 16000,
+     "minPrice": 12000,
+     "maxPrice": 25000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6000,
+     "minPrice": 3000,
+     "maxPrice": 10000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1775,
+     "minPrice": 1500,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "sweet_potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3150,
+     "minPrice": 2500,
+     "maxPrice": 4000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "muskmelon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 4000,
+     "maxPrice": 5000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 1400,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "pineapple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 4000,
+     "maxPrice": 6000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "colacasia": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8000,
+     "minPrice": 8000,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "apple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 13500,
+     "minPrice": 6000,
+     "maxPrice": 25000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "guar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 4000,
+     "maxPrice": 5000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2500,
+     "minPrice": 2000,
+     "maxPrice": 3000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6500,
+     "minPrice": 6000,
+     "maxPrice": 7000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "grapes": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 17500,
+     "minPrice": 15000,
+     "maxPrice": 20000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8000,
+     "minPrice": 8000,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "watermelon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2500,
+     "minPrice": 2000,
+     "maxPrice": 3000,
+     "marketCount": 1,
      "change": 0
     },
     "mustard": {
@@ -580,21 +1926,237 @@
     "Una"
    ],
    "rates": {
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3200,
+     "minPrice": 3000,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4200,
+     "minPrice": 4000,
+     "maxPrice": 4500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "kinnow": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4800,
+     "minPrice": 4500,
+     "maxPrice": 5000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "papaya": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3600,
+     "minPrice": 3500,
+     "maxPrice": 3700,
+     "marketCount": 1,
+     "change": 0
+    },
+    "onion": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2900,
+     "minPrice": 2000,
+     "maxPrice": 3500,
+     "marketCount": 16,
+     "change": 50
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7800,
+     "minPrice": 7500,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "orange": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6200,
+     "minPrice": 5500,
+     "maxPrice": 7000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4900,
+     "minPrice": 4800,
+     "maxPrice": 5000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 900,
+     "minPrice": 600,
+     "maxPrice": 1300,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 3000,
+     "maxPrice": 4000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7800,
+     "minPrice": 7500,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2300,
+     "minPrice": 2200,
+     "maxPrice": 2400,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7800,
+     "minPrice": 7500,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3400,
+     "minPrice": 3300,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1500,
+     "maxPrice": 2400,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3900,
+     "minPrice": 3800,
+     "maxPrice": 4000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "coriander_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3200,
+     "minPrice": 3000,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2550,
+     "minPrice": 2500,
+     "maxPrice": 2600,
+     "marketCount": 1,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1200,
+     "minPrice": 700,
+     "maxPrice": 1800,
+     "marketCount": 1,
+     "change": 0
+    },
+    "grapes": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 20000,
+     "minPrice": 16000,
+     "maxPrice": 24000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2200,
+     "minPrice": 2000,
+     "maxPrice": 2300,
+     "marketCount": 1,
+     "change": 0
+    },
     "potato": {
-     "asOf": "2026-12-26",
+     "asOf": "2026-12-27",
      "pricePerQuintal": 1200,
      "minPrice": 400,
      "maxPrice": 1800,
      "marketCount": 17,
-     "change": 100
+     "change": 0
     },
-    "onion": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 2850,
-     "minPrice": 2000,
-     "maxPrice": 3500,
-     "marketCount": 16,
-     "change": -50
+    "garlic": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 21000,
+     "minPrice": 14000,
+     "maxPrice": 28000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4200,
+     "minPrice": 4000,
+     "maxPrice": 4500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7800,
+     "minPrice": 7500,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "spinach": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 1400,
+     "maxPrice": 2300,
+     "marketCount": 1,
+     "change": 0
+    },
+    "beans": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2800,
+     "minPrice": 2500,
+     "maxPrice": 3000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2300,
+     "minPrice": 2200,
+     "maxPrice": 2600,
+     "marketCount": 1,
+     "change": 0
+    },
+    "watermelon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3100,
+     "minPrice": 3000,
+     "maxPrice": 3200,
+     "marketCount": 1,
+     "change": 0
     }
    }
   },
@@ -659,6 +2221,14 @@
     "Vijayapura"
    ],
    "rates": {
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 890,
+     "minPrice": 400,
+     "maxPrice": 1430,
+     "marketCount": 1,
+     "change": 0
+    },
     "maize": {
      "asOf": "2026-12-25",
      "pricePerQuintal": 3091,
@@ -746,25 +2316,210 @@
     "Kozhikode(Calicut)",
     "Malappuram",
     "Palakad",
+    "Pathanamthitta",
     "Thirssur",
     "Thiruvananthapuram",
     "Wayanad"
    ],
    "rates": {
-    "potato": {
+    "beetroot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 3200,
+     "maxPrice": 7000,
+     "marketCount": 5,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3400,
+     "minPrice": 3000,
+     "maxPrice": 3600,
+     "marketCount": 3,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6300,
+     "minPrice": 4000,
+     "maxPrice": 8600,
+     "marketCount": 8,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 3000,
+     "maxPrice": 5400,
+     "marketCount": 6,
+     "change": 0
+    },
+    "cucumber": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 3300,
-     "minPrice": 2080,
-     "maxPrice": 6500,
-     "marketCount": 21,
-     "change": -50
+     "minPrice": 1800,
+     "maxPrice": 5000,
+     "marketCount": 5,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3800,
+     "minPrice": 2800,
+     "maxPrice": 6600,
+     "marketCount": 5,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2200,
+     "maxPrice": 7300,
+     "marketCount": 5,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5350,
+     "minPrice": 3500,
+     "maxPrice": 6000,
+     "marketCount": 6,
+     "change": 0
     },
     "onion": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 4800,
+     "pricePerQuintal": 5000,
      "minPrice": 2800,
      "maxPrice": 19000,
-     "marketCount": 23,
+     "marketCount": 21,
+     "change": 0
+    },
+    "potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3350,
+     "minPrice": 2000,
+     "maxPrice": 6500,
+     "marketCount": 20,
+     "change": -50
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6200,
+     "minPrice": 6200,
+     "maxPrice": 6200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8400,
+     "minPrice": 8400,
+     "maxPrice": 8400,
+     "marketCount": 1,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 10500,
+     "minPrice": 8800,
+     "maxPrice": 12500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7200,
+     "minPrice": 5200,
+     "maxPrice": 10000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "drumstick": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 11450,
+     "minPrice": 10200,
+     "maxPrice": 13000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2850,
+     "minPrice": 1800,
+     "maxPrice": 3800,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5400,
+     "minPrice": 2800,
+     "maxPrice": 7800,
+     "marketCount": 2,
+     "change": 0
+    },
+    "apple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 16000,
+     "minPrice": 15500,
+     "maxPrice": 16500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "grapes": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9500,
+     "minPrice": 9000,
+     "maxPrice": 10000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "orange": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6500,
+     "minPrice": 6000,
+     "maxPrice": 7000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5500,
+     "minPrice": 4300,
+     "maxPrice": 7600,
+     "marketCount": 5,
+     "change": 0
+    },
+    "pineapple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5750,
+     "minPrice": 4000,
+     "maxPrice": 7300,
+     "marketCount": 2,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3800,
+     "minPrice": 1500,
+     "maxPrice": 5000,
+     "marketCount": 4,
+     "change": 0
+    },
+    "colacasia": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6700,
+     "minPrice": 6700,
+     "maxPrice": 6700,
+     "marketCount": 1,
+     "change": 0
+    },
+    "papaya": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6600,
+     "minPrice": 6600,
+     "maxPrice": 6600,
+     "marketCount": 1,
      "change": 0
     },
     "chana": {
@@ -845,28 +2600,100 @@
     "Vidisha"
    ],
    "rates": {
-    "onion": {
-     "asOf": "2026-12-27",
-     "pricePerQuintal": 1511,
-     "minPrice": 409,
-     "maxPrice": 2430,
-     "marketCount": 16,
-     "change": -11
-    },
     "paddy": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 2450,
      "minPrice": 1750,
      "maxPrice": 5325,
-     "marketCount": 43,
+     "marketCount": 42,
      "change": 150
     },
     "maize": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 2575,
+     "pricePerQuintal": 2561,
      "minPrice": 2000,
      "maxPrice": 2850,
-     "marketCount": 47,
+     "marketCount": 42,
+     "change": 0
+    },
+    "cotton": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9331,
+     "minPrice": 7250,
+     "maxPrice": 16851,
+     "marketCount": 13,
+     "change": 0
+    },
+    "jowar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2835,
+     "minPrice": 2560,
+     "maxPrice": 2835,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bajra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2503,
+     "minPrice": 1705,
+     "maxPrice": 2565,
+     "marketCount": 8,
+     "change": -7
+    },
+    "potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 850,
+     "minPrice": 400,
+     "maxPrice": 1475,
+     "marketCount": 15,
+     "change": 25
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 850,
+     "minPrice": 400,
+     "maxPrice": 3375,
+     "marketCount": 4,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1000,
+     "minPrice": 800,
+     "maxPrice": 4000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 650,
+     "minPrice": 200,
+     "maxPrice": 3075,
+     "marketCount": 4,
+     "change": 0
+    },
+    "mustard": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7610,
+     "minPrice": 5850,
+     "maxPrice": 8695,
+     "marketCount": 9,
+     "change": -105
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1000,
+     "minPrice": 1000,
+     "maxPrice": 1000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "sesame": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 13050,
+     "minPrice": 12100,
+     "maxPrice": 13800,
+     "marketCount": 2,
      "change": 0
     },
     "soybean": {
@@ -877,45 +2704,141 @@
      "marketCount": 29,
      "change": 10
     },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1100,
+     "maxPrice": 4000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "onion": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1522,
+     "minPrice": 409,
+     "maxPrice": 2430,
+     "marketCount": 17,
+     "change": -11
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2075,
+     "minPrice": 1500,
+     "maxPrice": 2500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 800,
+     "minPrice": 400,
+     "maxPrice": 2000,
+     "marketCount": 4,
+     "change": 0
+    },
     "wheat": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 2631,
+     "pricePerQuintal": 2620,
      "minPrice": 1980,
      "maxPrice": 3341,
-     "marketCount": 72,
+     "marketCount": 71,
      "change": -7
     },
-    "mustard": {
+    "brinjal": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 7600,
-     "minPrice": 5850,
-     "maxPrice": 8695,
-     "marketCount": 9,
-     "change": -105
+     "pricePerQuintal": 950,
+     "minPrice": 300,
+     "maxPrice": 3750,
+     "marketCount": 4,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 1000,
+     "maxPrice": 1400,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 700,
+     "minPrice": 600,
+     "maxPrice": 900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 1000,
+     "maxPrice": 5000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "coriander_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1200,
+     "minPrice": 1200,
+     "maxPrice": 1200,
+     "marketCount": 1,
+     "change": 0
     },
     "chana": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 6800,
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6768,
      "minPrice": 5700,
      "maxPrice": 9226.71,
-     "marketCount": 21,
-     "change": -76
+     "marketCount": 22,
+     "change": -32
     },
-    "potato": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 825,
+    "spinach": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 400,
      "minPrice": 400,
-     "maxPrice": 1475,
-     "marketCount": 14,
-     "change": -95
+     "maxPrice": 400,
+     "marketCount": 1,
+     "change": 0
     },
-    "bajra": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 2510,
-     "minPrice": 1700,
-     "maxPrice": 2573,
-     "marketCount": 9,
-     "change": -25
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 1000,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "methi_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1200,
+     "minPrice": 1000,
+     "maxPrice": 1200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2500,
+     "minPrice": 2300,
+     "maxPrice": 2700,
+     "marketCount": 1,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8250,
+     "minPrice": 5550,
+     "maxPrice": 9325,
+     "marketCount": 1,
+     "change": 0
+    },
+    "chilli_dry": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2500,
+     "minPrice": 2500,
+     "maxPrice": 2500,
+     "marketCount": 1,
+     "change": 0
     }
    }
   },
@@ -957,61 +2880,421 @@
     "Yavatmal"
    ],
    "rates": {
-    "potato": {
+    "ginger": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 1225,
-     "minPrice": 400,
-     "maxPrice": 2000,
-     "marketCount": 14,
-     "change": 25
-    },
-    "onion": {
-     "asOf": "2026-12-27",
-     "pricePerQuintal": 1650,
-     "minPrice": 400,
-     "maxPrice": 3700,
-     "marketCount": 24,
+     "pricePerQuintal": 5000,
+     "minPrice": 1500,
+     "maxPrice": 8000,
+     "marketCount": 6,
      "change": 0
     },
-    "wheat": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 2825,
-     "minPrice": 2151,
-     "maxPrice": 5500,
-     "marketCount": 41,
-     "change": -75
+    "amla": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2975,
+     "minPrice": 1500,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 700,
+     "minPrice": 400,
+     "maxPrice": 1500,
+     "marketCount": 10,
+     "change": 0
     },
     "maize": {
-     "asOf": "2026-12-26",
+     "asOf": "2026-12-27",
      "pricePerQuintal": 2750,
      "minPrice": 2400,
      "maxPrice": 4000,
-     "marketCount": 27,
-     "change": 50
+     "marketCount": 23,
+     "change": 0
+    },
+    "paddy": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3681,
+     "minPrice": 2101,
+     "maxPrice": 4210,
+     "marketCount": 13,
+     "change": -79
+    },
+    "papaya": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 500,
+     "maxPrice": 3000,
+     "marketCount": 5,
+     "change": 0
+    },
+    "beetroot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 600,
+     "maxPrice": 4000,
+     "marketCount": 5,
+     "change": 0
+    },
+    "drumstick": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4250,
+     "minPrice": 1000,
+     "maxPrice": 8000,
+     "marketCount": 6,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 1000,
+     "maxPrice": 9000,
+     "marketCount": 11,
+     "change": 0
     },
     "chana": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 6988,
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6975,
      "minPrice": 4000,
      "maxPrice": 9800,
-     "marketCount": 29,
-     "change": -337
+     "marketCount": 28,
+     "change": -13
     },
-    "bajra": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 2951,
-     "minPrice": 2100,
-     "maxPrice": 4800,
-     "marketCount": 14,
-     "change": -350
+    "coriander_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2250,
+     "minPrice": 800,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 600,
+     "maxPrice": 5000,
+     "marketCount": 4,
+     "change": 0
     },
     "soybean": {
-     "asOf": "2026-12-26",
+     "asOf": "2026-12-27",
      "pricePerQuintal": 7250,
      "minPrice": 6000,
      "maxPrice": 7700,
-     "marketCount": 61,
-     "change": -50
+     "marketCount": 57,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1125,
+     "minPrice": 400,
+     "maxPrice": 2000,
+     "marketCount": 12,
+     "change": 0
+    },
+    "onion": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1675,
+     "minPrice": 400,
+     "maxPrice": 3200,
+     "marketCount": 23,
+     "change": 0
+    },
+    "pomegranate": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5050,
+     "minPrice": 1000,
+     "maxPrice": 12000,
+     "marketCount": 4,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2950,
+     "minPrice": 800,
+     "maxPrice": 7000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3125,
+     "minPrice": 1000,
+     "maxPrice": 6500,
+     "marketCount": 6,
+     "change": 0
+    },
+    "pointed_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 2000,
+     "maxPrice": 6000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "ridge_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 1700,
+     "maxPrice": 8000,
+     "marketCount": 8,
+     "change": 0
+    },
+    "rice": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6800,
+     "minPrice": 6500,
+     "maxPrice": 7000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4750,
+     "minPrice": 1500,
+     "maxPrice": 8000,
+     "marketCount": 10,
+     "change": 0
+    },
+    "potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 400,
+     "maxPrice": 2100,
+     "marketCount": 16,
+     "change": 25
+    },
+    "guar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6500,
+     "minPrice": 2000,
+     "maxPrice": 12000,
+     "marketCount": 7,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3375,
+     "minPrice": 1500,
+     "maxPrice": 6000,
+     "marketCount": 10,
+     "change": 0
+    },
+    "arhar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9250,
+     "minPrice": 8450,
+     "maxPrice": 9640,
+     "marketCount": 4,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1275,
+     "minPrice": 500,
+     "maxPrice": 2000,
+     "marketCount": 10,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1000,
+     "maxPrice": 5000,
+     "marketCount": 8,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 400,
+     "maxPrice": 5000,
+     "marketCount": 5,
+     "change": 0
+    },
+    "muskmelon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 700,
+     "maxPrice": 3500,
+     "marketCount": 3,
+     "change": 0
+    },
+    "spinach": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1200,
+     "minPrice": 1000,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "watermelon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 500,
+     "maxPrice": 3000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3700,
+     "minPrice": 1400,
+     "maxPrice": 5000,
+     "marketCount": 9,
+     "change": 0
+    },
+    "bajra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2911,
+     "minPrice": 2100,
+     "maxPrice": 4000,
+     "marketCount": 11,
+     "change": -40
+    },
+    "mosambi": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 1000,
+     "maxPrice": 6000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "orange": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 2000,
+     "maxPrice": 12000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 600,
+     "maxPrice": 4000,
+     "marketCount": 8,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2225,
+     "minPrice": 600,
+     "maxPrice": 6000,
+     "marketCount": 10,
+     "change": 0
+    },
+    "wheat": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2803,
+     "minPrice": 2151,
+     "maxPrice": 5500,
+     "marketCount": 31,
+     "change": -22
+    },
+    "cotton": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9250,
+     "minPrice": 9000,
+     "maxPrice": 9300,
+     "marketCount": 1,
+     "change": 0
+    },
+    "apple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 14000,
+     "minPrice": 4000,
+     "maxPrice": 30000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "beans": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 1700,
+     "maxPrice": 7000,
+     "marketCount": 7,
+     "change": 0
+    },
+    "garlic": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 13750,
+     "minPrice": 5000,
+     "maxPrice": 20000,
+     "marketCount": 4,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 800,
+     "minPrice": 500,
+     "maxPrice": 1000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "pineapple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3800,
+     "minPrice": 1600,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "sapota": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 2000,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "grapes": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9000,
+     "minPrice": 4000,
+     "maxPrice": 16000,
+     "marketCount": 3,
+     "change": 0
+    },
+    "sweet_potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2875,
+     "minPrice": 2500,
+     "maxPrice": 3000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2775,
+     "minPrice": 1600,
+     "maxPrice": 4000,
+     "marketCount": 6,
+     "change": 0
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2750,
+     "minPrice": 1000,
+     "maxPrice": 5000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "jowar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2551,
+     "minPrice": 2551,
+     "maxPrice": 2551,
+     "marketCount": 1,
+     "change": 0
+    },
+    "methi_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1200,
+     "maxPrice": 2000,
+     "marketCount": 1,
+     "change": 0
     },
     "mustard": {
      "asOf": "2026-12-25",
@@ -1020,14 +3303,6 @@
      "maxPrice": 11500,
      "marketCount": 2,
      "change": 1825
-    },
-    "paddy": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 3760,
-     "minPrice": 2101,
-     "maxPrice": 4400,
-     "marketCount": 15,
-     "change": -290
     }
    }
   },
@@ -1121,35 +3396,192 @@
     "Bhadrak",
     "Bolangir",
     "Boudh",
+    "Cuttack",
     "Dhenkanal",
+    "Gajapati",
+    "Ganjam",
     "Jagatsinghpur",
     "Jharsuguda",
     "Kalahandi",
     "Kendrapara",
+    "Keonjhar",
     "Khurda",
     "Koraput",
     "Mayurbhanja",
     "Nuapada",
+    "Puri",
     "Sambalpur",
     "Sonepur",
     "Sundergarh"
    ],
    "rates": {
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1600,
+     "minPrice": 800,
+     "maxPrice": 4000,
+     "marketCount": 14,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1650,
+     "minPrice": 800,
+     "maxPrice": 3000,
+     "marketCount": 16,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1000,
+     "maxPrice": 4000,
+     "marketCount": 12,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2800,
+     "minPrice": 2200,
+     "maxPrice": 6200,
+     "marketCount": 7,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1000,
+     "maxPrice": 3000,
+     "marketCount": 4,
+     "change": 0
+    },
     "potato": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 1725,
+     "pricePerQuintal": 1700,
      "minPrice": 1200,
      "maxPrice": 2500,
-     "marketCount": 12,
+     "marketCount": 13,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2900,
+     "minPrice": 900,
+     "maxPrice": 6000,
+     "marketCount": 17,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 800,
+     "maxPrice": 3000,
+     "marketCount": 5,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3700,
+     "minPrice": 2500,
+     "maxPrice": 7500,
+     "marketCount": 6,
      "change": 0
     },
     "onion": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 3820,
-     "minPrice": 3000,
+     "pricePerQuintal": 3640,
+     "minPrice": 2800,
      "maxPrice": 5000,
-     "marketCount": 10,
+     "marketCount": 11,
      "change": -15
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1200,
+     "minPrice": 800,
+     "maxPrice": 2000,
+     "marketCount": 9,
+     "change": 0
+    },
+    "garlic": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 12000,
+     "minPrice": 12000,
+     "maxPrice": 12000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 3000,
+     "maxPrice": 3000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5650,
+     "minPrice": 5000,
+     "maxPrice": 6000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1800,
+     "maxPrice": 2200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "ridge_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5500,
+     "minPrice": 5400,
+     "maxPrice": 5600,
+     "marketCount": 1,
+     "change": 0
+    },
+    "beans": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4200,
+     "minPrice": 4200,
+     "maxPrice": 4200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "pointed_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 3000,
+     "maxPrice": 3000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "drumstick": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7500,
+     "minPrice": 7000,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3300,
+     "minPrice": 3200,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4600,
+     "minPrice": 4300,
+     "maxPrice": 4900,
+     "marketCount": 1,
+     "change": 0
     }
    }
   },
@@ -1178,20 +3610,132 @@
     "Tarntaran"
    ],
    "rates": {
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1700,
+     "minPrice": 1400,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1275,
+     "minPrice": 600,
+     "maxPrice": 1700,
+     "marketCount": 4,
+     "change": 0
+    },
     "potato": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 800,
-     "minPrice": 100,
+     "minPrice": 300,
      "maxPrice": 1300,
-     "marketCount": 26,
+     "marketCount": 21,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1550,
+     "minPrice": 700,
+     "maxPrice": 3800,
+     "marketCount": 4,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2200,
+     "minPrice": 2000,
+     "maxPrice": 3000,
+     "marketCount": 3,
      "change": 0
     },
     "onion": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 2700,
+     "pricePerQuintal": 2900,
      "minPrice": 1100,
      "maxPrice": 4500,
-     "marketCount": 22,
+     "marketCount": 21,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3280,
+     "minPrice": 3100,
+     "maxPrice": 3280,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2550,
+     "minPrice": 2000,
+     "maxPrice": 4000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "spinach": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1105,
+     "minPrice": 709,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2000,
+     "maxPrice": 4000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1500,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "methi_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 900,
+     "minPrice": 900,
+     "maxPrice": 900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 250,
+     "minPrice": 250,
+     "maxPrice": 250,
+     "marketCount": 1,
+     "change": 0
+    },
+    "kinnow": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2000,
+     "maxPrice": 4000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 900,
+     "minPrice": 900,
+     "maxPrice": 900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 700,
+     "minPrice": 700,
+     "maxPrice": 700,
+     "marketCount": 1,
      "change": 0
     },
     "paddy": {
@@ -1246,21 +3790,181 @@
     "Udaipur"
    ],
    "rates": {
+    "coriander_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2300,
+     "minPrice": 2000,
+     "maxPrice": 2500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "methi_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 1500,
+     "maxPrice": 2000,
+     "marketCount": 1,
+     "change": 0
+    },
     "potato": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 1022,
+     "pricePerQuintal": 1011,
      "minPrice": 400,
      "maxPrice": 1600,
-     "marketCount": 9,
+     "marketCount": 10,
      "change": 122
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 1000,
+     "maxPrice": 1200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1900,
+     "minPrice": 1000,
+     "maxPrice": 2400,
+     "marketCount": 3,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3200,
+     "minPrice": 3000,
+     "maxPrice": 3400,
+     "marketCount": 1,
+     "change": 0
+    },
+    "beetroot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2300,
+     "minPrice": 2000,
+     "maxPrice": 2500,
+     "marketCount": 1,
+     "change": 0
     },
     "onion": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 2300,
+     "pricePerQuintal": 2100,
      "minPrice": 600,
-     "maxPrice": 3800,
-     "marketCount": 12,
+     "maxPrice": 3000,
+     "marketCount": 10,
      "change": 100
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5300,
+     "minPrice": 5000,
+     "maxPrice": 5500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1800,
+     "maxPrice": 2200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2800,
+     "maxPrice": 3200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3300,
+     "minPrice": 3000,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2600,
+     "minPrice": 2500,
+     "maxPrice": 2800,
+     "marketCount": 1,
+     "change": 0
+    },
+    "garlic": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 15000,
+     "minPrice": 15000,
+     "maxPrice": 15000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bajra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2518,
+     "minPrice": 2000,
+     "maxPrice": 2800,
+     "marketCount": 19,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3400,
+     "minPrice": 3000,
+     "maxPrice": 3600,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1800,
+     "maxPrice": 2200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 1200,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2600,
+     "minPrice": 2500,
+     "maxPrice": 2800,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1600,
+     "minPrice": 1500,
+     "maxPrice": 1800,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1800,
+     "maxPrice": 2200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 1200,
+     "maxPrice": 1500,
+     "marketCount": 1,
+     "change": 0
     },
     "wheat": {
      "asOf": "2026-12-26",
@@ -1277,14 +3981,6 @@
      "maxPrice": 8850,
      "marketCount": 20,
      "change": 97
-    },
-    "bajra": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 2518,
-     "minPrice": 2000,
-     "maxPrice": 2800,
-     "marketCount": 19,
-     "change": 0
     },
     "paddy": {
      "asOf": "2026-12-26",
@@ -1362,20 +4058,340 @@
     "Virudhunagar"
    ],
    "rates": {
-    "onion": {
+    "banana": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 4050,
+     "pricePerQuintal": 5500,
      "minPrice": 2500,
-     "maxPrice": 7000,
+     "maxPrice": 15000,
+     "marketCount": 151,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3250,
+     "minPrice": 1000,
+     "maxPrice": 10000,
+     "marketCount": 165,
+     "change": 0
+    },
+    "coriander_leaves": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 1500,
+     "maxPrice": 8500,
+     "marketCount": 152,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1900,
+     "minPrice": 1000,
+     "maxPrice": 4000,
+     "marketCount": 162,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2200,
+     "minPrice": 800,
+     "maxPrice": 5000,
+     "marketCount": 157,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2250,
+     "minPrice": 1000,
+     "maxPrice": 4100,
+     "marketCount": 149,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 2500,
+     "maxPrice": 8000,
      "marketCount": 130,
-     "change": -200
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6750,
+     "minPrice": 4000,
+     "maxPrice": 9200,
+     "marketCount": 70,
+     "change": 0
+    },
+    "drumstick": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 12000,
+     "minPrice": 5000,
+     "maxPrice": 18000,
+     "marketCount": 129,
+     "change": 0
+    },
+    "amla": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6500,
+     "minPrice": 2500,
+     "maxPrice": 12000,
+     "marketCount": 73,
+     "change": 0
+    },
+    "garlic": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 22000,
+     "minPrice": 10000,
+     "maxPrice": 34000,
+     "marketCount": 78,
+     "change": 0
+    },
+    "sapota": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 3000,
+     "maxPrice": 7000,
+     "marketCount": 61,
+     "change": 0
     },
     "potato": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 3750,
      "minPrice": 1500,
      "maxPrice": 7000,
-     "marketCount": 115,
+     "marketCount": 140,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4750,
+     "minPrice": 2000,
+     "maxPrice": 12000,
+     "marketCount": 157,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2750,
+     "minPrice": 1000,
+     "maxPrice": 4500,
+     "marketCount": 129,
+     "change": 0
+    },
+    "ridge_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 2000,
+     "maxPrice": 7000,
+     "marketCount": 152,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2750,
+     "minPrice": 1000,
+     "maxPrice": 5000,
+     "marketCount": 152,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 10250,
+     "minPrice": 1500,
+     "maxPrice": 20000,
+     "marketCount": 147,
+     "change": 0
+    },
+    "papaya": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3750,
+     "minPrice": 1500,
+     "maxPrice": 6000,
+     "marketCount": 130,
+     "change": 0
+    },
+    "beans": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4750,
+     "minPrice": 2500,
+     "maxPrice": 11000,
+     "marketCount": 129,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3750,
+     "minPrice": 1500,
+     "maxPrice": 10000,
+     "marketCount": 79,
+     "change": 0
+    },
+    "sweet_potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4550,
+     "minPrice": 2500,
+     "maxPrice": 8000,
+     "marketCount": 84,
+     "change": 0
+    },
+    "beetroot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4200,
+     "minPrice": 1500,
+     "maxPrice": 7000,
+     "marketCount": 131,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 1500,
+     "maxPrice": 6000,
+     "marketCount": 163,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7500,
+     "minPrice": 5500,
+     "maxPrice": 18000,
+     "marketCount": 128,
+     "change": 0
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7500,
+     "minPrice": 3500,
+     "maxPrice": 11000,
+     "marketCount": 97,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5800,
+     "minPrice": 3500,
+     "maxPrice": 11000,
+     "marketCount": 63,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5600,
+     "minPrice": 3600,
+     "maxPrice": 10000,
+     "marketCount": 160,
+     "change": 0
+    },
+    "groundnut": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7500,
+     "minPrice": 4500,
+     "maxPrice": 12000,
+     "marketCount": 41,
+     "change": 0
+    },
+    "onion": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4100,
+     "minPrice": 2500,
+     "maxPrice": 7000,
+     "marketCount": 153,
+     "change": -200
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3250,
+     "minPrice": 1400,
+     "maxPrice": 6000,
+     "marketCount": 119,
+     "change": 0
+    },
+    "orange": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8800,
+     "minPrice": 6000,
+     "maxPrice": 16000,
+     "marketCount": 25,
+     "change": 0
+    },
+    "muskmelon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4750,
+     "minPrice": 3400,
+     "maxPrice": 8000,
+     "marketCount": 6,
+     "change": 0
+    },
+    "watermelon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2250,
+     "minPrice": 1000,
+     "maxPrice": 4000,
+     "marketCount": 20,
+     "change": 0
+    },
+    "mushroom": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 23500,
+     "minPrice": 14000,
+     "maxPrice": 30000,
+     "marketCount": 28,
+     "change": 0
+    },
+    "apple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 18750,
+     "minPrice": 10000,
+     "maxPrice": 30000,
+     "marketCount": 24,
+     "change": 0
+    },
+    "pomegranate": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 17000,
+     "minPrice": 11000,
+     "maxPrice": 24000,
+     "marketCount": 31,
+     "change": 0
+    },
+    "pineapple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6000,
+     "minPrice": 4000,
+     "maxPrice": 12000,
+     "marketCount": 13,
+     "change": 0
+    },
+    "grapes": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9500,
+     "minPrice": 6000,
+     "maxPrice": 16000,
+     "marketCount": 24,
+     "change": 0
+    },
+    "chilli_dry": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 18500,
+     "minPrice": 10000,
+     "maxPrice": 26000,
+     "marketCount": 4,
+     "change": 0
+    },
+    "mosambi": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5500,
+     "minPrice": 2500,
+     "maxPrice": 8000,
+     "marketCount": 33,
+     "change": 0
+    },
+    "arhar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5625,
+     "minPrice": 4000,
+     "maxPrice": 8000,
+     "marketCount": 20,
      "change": 0
     },
     "soybean": {
@@ -1383,8 +4399,24 @@
      "pricePerQuintal": 8500,
      "minPrice": 7000,
      "maxPrice": 12000,
-     "marketCount": 11,
+     "marketCount": 13,
      "change": -375
+    },
+    "colacasia": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 6200,
+     "minPrice": 3000,
+     "maxPrice": 8400,
+     "marketCount": 59,
+     "change": 0
+    },
+    "mango": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 10000,
+     "minPrice": 5000,
+     "maxPrice": 15000,
+     "marketCount": 2,
+     "change": 0
     },
     "paddy": {
      "asOf": "2026-12-18",
@@ -1446,37 +4478,245 @@
     "Warangal"
    ],
    "rates": {
-    "paddy": {
-     "asOf": "2026-12-27",
-     "pricePerQuintal": 2900,
-     "minPrice": 2400,
-     "maxPrice": 3500,
-     "marketCount": 10,
-     "change": 100
-    },
     "potato": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 1890,
-     "minPrice": 400,
+     "pricePerQuintal": 2100,
+     "minPrice": 600,
      "maxPrice": 3000,
-     "marketCount": 13,
+     "marketCount": 12,
      "change": -60
+    },
+    "paddy": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2921,
+     "minPrice": 2371,
+     "maxPrice": 4133,
+     "marketCount": 16,
+     "change": 100
+    },
+    "beetroot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2800,
+     "minPrice": 1000,
+     "maxPrice": 3600,
+     "marketCount": 8,
+     "change": 0
+    },
+    "beans": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 2500,
+     "maxPrice": 4500,
+     "marketCount": 7,
+     "change": 0
+    },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 2000,
+     "maxPrice": 4500,
+     "marketCount": 9,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 400,
+     "maxPrice": 1500,
+     "marketCount": 9,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 500,
+     "maxPrice": 4500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 800,
+     "maxPrice": 3000,
+     "marketCount": 7,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2100,
+     "minPrice": 500,
+     "maxPrice": 3200,
+     "marketCount": 8,
+     "change": 0
+    },
+    "castor": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7200,
+     "minPrice": 7200,
+     "maxPrice": 7200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1400,
+     "minPrice": 1200,
+     "maxPrice": 1600,
+     "marketCount": 1,
+     "change": 0
+    },
+    "colacasia": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 4500,
+     "maxPrice": 5500,
+     "marketCount": 6,
+     "change": 0
+    },
+    "drumstick": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7500,
+     "minPrice": 4000,
+     "maxPrice": 8000,
+     "marketCount": 6,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 500,
+     "maxPrice": 2000,
+     "marketCount": 8,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 2000,
+     "maxPrice": 5200,
+     "marketCount": 9,
+     "change": 0
+    },
+    "cotton": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8950,
+     "minPrice": 8600,
+     "maxPrice": 9300,
+     "marketCount": 2,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3800,
+     "minPrice": 2000,
+     "maxPrice": 4500,
+     "marketCount": 9,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 1000,
+     "maxPrice": 1500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2300,
+     "minPrice": 1200,
+     "maxPrice": 2800,
+     "marketCount": 9,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2150,
+     "minPrice": 800,
+     "maxPrice": 2400,
+     "marketCount": 8,
+     "change": 0
+    },
+    "ragi": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3535,
+     "minPrice": 3535,
+     "maxPrice": 3535,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 500,
+     "maxPrice": 2500,
+     "marketCount": 9,
+     "change": 0
+    },
+    "groundnut": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8499,
+     "minPrice": 5469,
+     "maxPrice": 9627,
+     "marketCount": 1,
+     "change": 0
     },
     "onion": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 3000,
-     "minPrice": 500,
+     "minPrice": 800,
      "maxPrice": 4800,
-     "marketCount": 10,
+     "marketCount": 9,
+     "change": 0
+    },
+    "ridge_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 2000,
+     "maxPrice": 4500,
+     "marketCount": 7,
+     "change": 0
+    },
+    "peas_dry": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2000,
+     "maxPrice": 4500,
+     "marketCount": 3,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 2500,
+     "maxPrice": 4500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "arhar": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9526,
+     "minPrice": 8211,
+     "maxPrice": 9671,
+     "marketCount": 1,
+     "change": 0
+    },
+    "sweet_potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 2000,
+     "maxPrice": 2200,
+     "marketCount": 1,
      "change": 0
     },
     "maize": {
-     "asOf": "2026-12-19",
-     "pricePerQuintal": 2801,
-     "minPrice": 2000,
-     "maxPrice": 3070,
-     "marketCount": 13,
-     "change": -122
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2611,
+     "minPrice": 2611,
+     "maxPrice": 2611,
+     "marketCount": 1,
+     "change": -190
     },
     "chana": {
      "asOf": "2026-12-19",
@@ -1509,21 +4749,101 @@
     "West District"
    ],
    "rates": {
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 1500,
+     "maxPrice": 2000,
+     "marketCount": 1,
+     "change": 0
+    },
     "potato": {
-     "asOf": "2026-12-26",
+     "asOf": "2026-12-27",
      "pricePerQuintal": 2200,
      "minPrice": 1100,
      "maxPrice": 3000,
      "marketCount": 8,
      "change": 0
     },
-    "onion": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 3825,
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 14500,
+     "minPrice": 13500,
+     "maxPrice": 15000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5400,
      "minPrice": 2900,
-     "maxPrice": 5000,
+     "maxPrice": 8000,
      "marketCount": 4,
-     "change": 825
+     "change": 0
+    },
+    "onion": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4100,
+     "minPrice": 2900,
+     "maxPrice": 5500,
+     "marketCount": 4,
+     "change": 275
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5950,
+     "minPrice": 5850,
+     "maxPrice": 6000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7800,
+     "minPrice": 7500,
+     "maxPrice": 8000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8250,
+     "minPrice": 5000,
+     "maxPrice": 12000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7825,
+     "minPrice": 7500,
+     "maxPrice": 8000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1850,
+     "maxPrice": 4500,
+     "marketCount": 3,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4725,
+     "minPrice": 3500,
+     "maxPrice": 6000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4950,
+     "minPrice": 4850,
+     "maxPrice": 5000,
+     "marketCount": 1,
+     "change": 0
     }
    }
   },
@@ -1547,6 +4867,7 @@
     "Bareilly",
     "Basti",
     "Bhadohi(Sant Ravi Nagar)",
+    "Bijnor",
     "Bulandshahar",
     "Chandauli",
     "Chitrakut",
@@ -1582,6 +4903,7 @@
     "Mau(Maunathbhanjan)",
     "Mirzapur",
     "Muzaffarnagar",
+    "Pillibhit",
     "Pratapgarh",
     "Prayagraj",
     "Raebarelli",
@@ -1611,7 +4933,71 @@
      "pricePerQuintal": 700,
      "minPrice": 500,
      "maxPrice": 2000,
-     "marketCount": 25,
+     "marketCount": 26,
+     "change": 0
+    },
+    "chilli_dry": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 15000,
+     "minPrice": 15000,
+     "maxPrice": 15000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1105,
+     "minPrice": 800,
+     "maxPrice": 2800,
+     "marketCount": 10,
+     "change": 0
+    },
+    "wheat": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2685,
+     "minPrice": 2475,
+     "maxPrice": 3000,
+     "marketCount": 22,
+     "change": 60
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2304,
+     "minPrice": 1000,
+     "maxPrice": 4000,
+     "marketCount": 4,
+     "change": 0
+    },
+    "mustard": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8033,
+     "minPrice": 7000,
+     "maxPrice": 8700,
+     "marketCount": 3,
+     "change": -283
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 1000,
+     "maxPrice": 1200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1400,
+     "maxPrice": 1600,
+     "marketCount": 2,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1450,
+     "maxPrice": 1520,
+     "marketCount": 1,
      "change": 0
     },
     "bajra": {
@@ -1622,21 +5008,93 @@
      "marketCount": 6,
      "change": -18
     },
-    "wheat": {
+    "ginger": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 2685,
-     "minPrice": 2475,
-     "maxPrice": 3000,
-     "marketCount": 22,
-     "change": 60
+     "pricePerQuintal": 3550,
+     "minPrice": 2000,
+     "maxPrice": 4300,
+     "marketCount": 4,
+     "change": 0
     },
-    "mustard": {
+    "peas_dry": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 8033,
-     "minPrice": 7000,
-     "maxPrice": 8700,
-     "marketCount": 3,
-     "change": -283
+     "pricePerQuintal": 3350,
+     "minPrice": 3200,
+     "maxPrice": 3500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "rice": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2543,
+     "minPrice": 2000,
+     "maxPrice": 6525,
+     "marketCount": 8,
+     "change": 0
+    },
+    "lemon": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8550,
+     "minPrice": 8000,
+     "maxPrice": 9200,
+     "marketCount": 2,
+     "change": 0
+    },
+    "sweet_potato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2100,
+     "minPrice": 2000,
+     "maxPrice": 2200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1450,
+     "maxPrice": 1520,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1450,
+     "maxPrice": 1520,
+     "marketCount": 1,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1750,
+     "minPrice": 1450,
+     "maxPrice": 2000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1550,
+     "minPrice": 1000,
+     "maxPrice": 2020,
+     "marketCount": 2,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1850,
+     "maxPrice": 2020,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1800,
+     "minPrice": 1450,
+     "maxPrice": 2200,
+     "marketCount": 2,
+     "change": 0
     },
     "onion": {
      "asOf": "2026-12-27",
@@ -1646,12 +5104,68 @@
      "marketCount": 13,
      "change": 50
     },
+    "okra": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3000,
+     "minPrice": 2500,
+     "maxPrice": 3020,
+     "marketCount": 1,
+     "change": 0
+    },
+    "ridge_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1450,
+     "maxPrice": 1520,
+     "marketCount": 1,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1300,
+     "minPrice": 1000,
+     "maxPrice": 1520,
+     "marketCount": 2,
+     "change": 0
+    },
+    "spinach": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1500,
+     "minPrice": 1450,
+     "maxPrice": 1520,
+     "marketCount": 1,
+     "change": 0
+    },
+    "garlic": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 4000,
+     "maxPrice": 4000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2100,
+     "minPrice": 2000,
+     "maxPrice": 2200,
+     "marketCount": 1,
+     "change": 0
+    },
     "chana": {
      "asOf": "2026-12-27",
      "pricePerQuintal": 8169,
      "minPrice": 6200,
      "maxPrice": 15296,
      "marketCount": 7,
+     "change": 0
+    },
+    "groundnut": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8316,
+     "minPrice": 8315.77,
+     "maxPrice": 8315.77,
+     "marketCount": 1,
      "change": 0
     },
     "maize": {
@@ -1684,20 +5198,228 @@
     "Udhamsinghnagar"
    ],
    "rates": {
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 950,
+     "minPrice": 400,
+     "maxPrice": 1500,
+     "marketCount": 4,
+     "change": 0
+    },
+    "cauliflower": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1700,
+     "minPrice": 800,
+     "maxPrice": 2500,
+     "marketCount": 5,
+     "change": 0
+    },
+    "capsicum": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2050,
+     "minPrice": 1900,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "bottle_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 500,
+     "maxPrice": 2500,
+     "marketCount": 6,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5500,
+     "minPrice": 5000,
+     "maxPrice": 6000,
+     "marketCount": 1,
+     "change": 0
+    },
     "potato": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 925,
+     "pricePerQuintal": 950,
      "minPrice": 400,
      "maxPrice": 1800,
-     "marketCount": 6,
+     "marketCount": 9,
      "change": -25
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 800,
+     "minPrice": 500,
+     "maxPrice": 1400,
+     "marketCount": 4,
+     "change": 0
+    },
+    "peas_dry": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1200,
+     "minPrice": 1000,
+     "maxPrice": 1200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1600,
+     "minPrice": 500,
+     "maxPrice": 2500,
+     "marketCount": 5,
+     "change": 0
+    },
+    "apple": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5000,
+     "minPrice": 3500,
+     "maxPrice": 7500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "paddy": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2441,
+     "minPrice": 2326,
+     "maxPrice": 2441,
+     "marketCount": 3,
+     "change": 70
+    },
+    "rice": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 8900,
+     "minPrice": 8900,
+     "maxPrice": 8900,
+     "marketCount": 1,
+     "change": 0
+    },
+    "kinnow": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2050,
+     "minPrice": 1200,
+     "maxPrice": 2100,
+     "marketCount": 2,
+     "change": 0
     },
     "onion": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 2700,
+     "pricePerQuintal": 2500,
      "minPrice": 1200,
      "maxPrice": 6500,
+     "marketCount": 8,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 550,
+     "minPrice": 300,
+     "maxPrice": 1200,
+     "marketCount": 4,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 725,
+     "minPrice": 350,
+     "maxPrice": 1000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "orange": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3200,
+     "minPrice": 3000,
+     "maxPrice": 3500,
+     "marketCount": 1,
+     "change": 0
+    },
+    "colacasia": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1000,
+     "minPrice": 1000,
+     "maxPrice": 1000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "green_peas": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1950,
+     "minPrice": 1400,
+     "maxPrice": 3000,
+     "marketCount": 2,
+     "change": 0
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2200,
+     "minPrice": 2000,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "papaya": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2100,
+     "minPrice": 1800,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1000,
+     "maxPrice": 2500,
+     "marketCount": 3,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 500,
+     "maxPrice": 2000,
      "marketCount": 5,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1100,
+     "minPrice": 400,
+     "maxPrice": 2000,
+     "marketCount": 4,
+     "change": 0
+    },
+    "banana": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1200,
+     "minPrice": 750,
+     "maxPrice": 1650,
+     "marketCount": 2,
+     "change": 0
+    },
+    "mosambi": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3800,
+     "minPrice": 3500,
+     "maxPrice": 4200,
+     "marketCount": 1,
+     "change": 0
+    },
+    "pomegranate": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4000,
+     "minPrice": 3500,
+     "maxPrice": 4000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1000,
+     "minPrice": 800,
+     "maxPrice": 1200,
+     "marketCount": 1,
      "change": 0
     },
     "wheat": {
@@ -1707,14 +5429,6 @@
      "maxPrice": 2600,
      "marketCount": 1,
      "change": 0
-    },
-    "paddy": {
-     "asOf": "2026-12-26",
-     "pricePerQuintal": 2371,
-     "minPrice": 2300,
-     "maxPrice": 2441,
-     "marketCount": 2,
-     "change": -30
     },
     "maize": {
      "asOf": "2026-12-19",
@@ -1758,20 +5472,116 @@
     "Uttar Dinajpur"
    ],
    "rates": {
+    "onion": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3300,
+     "minPrice": 2200,
+     "maxPrice": 3900,
+     "marketCount": 14,
+     "change": 0
+    },
+    "green_chilli": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3800,
+     "minPrice": 3000,
+     "maxPrice": 4200,
+     "marketCount": 3,
+     "change": 0
+    },
+    "carrot": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 3500,
+     "minPrice": 2000,
+     "maxPrice": 4600,
+     "marketCount": 2,
+     "change": 0
+    },
     "potato": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 1055,
+     "pricePerQuintal": 1035,
      "minPrice": 530,
      "maxPrice": 1500,
      "marketCount": 22,
      "change": 5
     },
-    "onion": {
+    "rice": {
      "asOf": "2026-12-27",
-     "pricePerQuintal": 3300,
-     "minPrice": 2300,
-     "maxPrice": 3900,
-     "marketCount": 15,
+     "pricePerQuintal": 5275,
+     "minPrice": 3500,
+     "maxPrice": 5500,
+     "marketCount": 3,
+     "change": 0
+    },
+    "cucumber": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 5100,
+     "minPrice": 5000,
+     "maxPrice": 5300,
+     "marketCount": 1,
+     "change": 0
+    },
+    "tomato": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2200,
+     "minPrice": 1900,
+     "maxPrice": 3200,
+     "marketCount": 6,
+     "change": 0
+    },
+    "bitter_gourd": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4500,
+     "minPrice": 4300,
+     "maxPrice": 5125,
+     "marketCount": 3,
+     "change": 0
+    },
+    "radish": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 1900,
+     "minPrice": 1800,
+     "maxPrice": 2000,
+     "marketCount": 1,
+     "change": 0
+    },
+    "cabbage": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2150,
+     "minPrice": 1400,
+     "maxPrice": 2900,
+     "marketCount": 4,
+     "change": 0
+    },
+    "brinjal": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 4325,
+     "minPrice": 2800,
+     "maxPrice": 5200,
+     "marketCount": 4,
+     "change": 0
+    },
+    "pumpkin": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 2000,
+     "minPrice": 1700,
+     "maxPrice": 2500,
+     "marketCount": 2,
+     "change": 0
+    },
+    "ginger": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 7600,
+     "minPrice": 7500,
+     "maxPrice": 7700,
+     "marketCount": 1,
+     "change": 0
+    },
+    "guava": {
+     "asOf": "2026-12-27",
+     "pricePerQuintal": 9300,
+     "minPrice": 9000,
+     "maxPrice": 9500,
+     "marketCount": 1,
      "change": 0
     },
     "wheat": {
