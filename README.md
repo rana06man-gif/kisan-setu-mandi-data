@@ -9,7 +9,9 @@ api.data.gov.in refuses connections from outside India (GitHub Actions and AI St
 
 Each rate is the median modal price (â‚¹ per quintal) across the mandis that reported on `asOf`, with the lowest and highest prices of that day. `change` is the difference from the previous trading day's median.
 
-Crops: wheat, paddy, mustard, potato, maize, chana, bajra, onion, soybean. Sugarcane is not traded in mandis and is set by hand in the app.
+Crops: 75 (grains, pulses, oilseeds, cotton, spices, vegetables, fruits); the full list is `CROPS` in `scripts/fetch-rates.mjs`. Sugarcane is not traded in mandis and is set by hand in the app.
+
+A district keeps its last reported rate, with its true date, for 10 days. State and India rates are medians over the last 3 days.
 
 If the source returns too few records (outage, holiday), the previous data is kept.
 

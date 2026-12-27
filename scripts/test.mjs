@@ -9,7 +9,9 @@ assert.equal(cropOf('Onion Green'), null);
 assert.equal(cropOf('Mustard Oil'), null);
 assert.equal(cropOf('Soyabean'), 'soybean');
 assert.equal(cropOf('Bajra(Pearl Millet/Cumbu)'), 'bajra');
-assert.equal(cropOf('Tomato'), null);
+assert.equal(cropOf('Tomato'), 'tomato');
+assert.equal(cropOf('Black Gram Dal(Urd Dal)'), null);
+assert.equal(cropOf('Groundnut'), 'groundnut');
 
 const rec = (state, district, market, commodity, date, min, max, modal) =>
   ({ state, district, market, commodity, variety: 'Other', arrival_date: date, min_price: String(min), max_price: String(max), modal_price: String(modal) });
@@ -46,7 +48,7 @@ assert.equal(a.index.states['Uttar Pradesh'].rates.wheat.markets, undefined); //
 const day2 = [rec('Uttar Pradesh', 'Ghaziabad', 'Ghaziabad', 'Wheat', '15/12/2026', 2500, 2550, 2520)];
 const b = build(day2, a.index, a.stateFiles);
 assert.equal(b.stateFiles['uttar-pradesh'].districts.Ghaziabad.wheat.change, 50);
-assert.equal(b.index.states['Uttar Pradesh'].rates.wheat.change, 40);
+assert.equal(b.index.states['Uttar Pradesh'].rates.wheat.change, 30); // Meerut's rate from the day before still counts
 const c = build(day2, b.index, b.stateFiles);
 assert.equal(c.stateFiles['uttar-pradesh'].districts.Ghaziabad.wheat.change, 50);
 
